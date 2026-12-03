@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 330.1 Autobahn</title>
+  <rect x="16.5" y="3.5" width="67" height="93" rx="6" fill="#FFFFFF" stroke="param(fill) #00538A" stroke-opacity="param(fill-opacity) 1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="7" width="60" height="86" rx="4" fill="param(fill) #00538A" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <polygon points="35,82 43.5,82 47.5,28 45.5,28" fill="#FFFFFF" stroke="none"/>
+  <polygon points="65,82 56.5,82 52.5,28 54.5,28" fill="#FFFFFF" stroke="none"/>
+  <rect x="28" y="43" width="44" height="6.5" rx="0" fill="#FFFFFF" stroke="none"/>
+  <rect x="31" y="47" width="5" height="9" rx="0" fill="#FFFFFF" stroke="none"/>
+  <rect x="64" y="47" width="5" height="9" rx="0" fill="#FFFFFF" stroke="none"/>
+</svg>

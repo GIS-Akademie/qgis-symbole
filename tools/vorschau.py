@@ -7,7 +7,7 @@ Die Symbole stehen in der Reihenfolge der Symboldatei; es wird nichts im Reposit
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import Ctx, render, find_font
-from sammlungen import load, raster
+from sammlungen import load, raster, rand_bericht
 from PIL import Image, ImageDraw, ImageFont
 
 if len(sys.argv) < 3:
@@ -31,3 +31,5 @@ for i, (sn, title, fill, outline, elems) in enumerate(syms):
     d.text((x + cw / 2 - w / 2, y + size + 6), label, fill="#333333", font=font)
 sheet.save(sys.argv[2])
 print(mod.KEY, len(syms), "Symbole ->", sys.argv[2])
+bericht = rand_bericht(mod)
+print(bericht or "Rand-Regel eingehalten" if isinstance(getattr(mod, "RAND", None), dict) else "")

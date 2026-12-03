@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 455.1-20 Ankündigung oder Fortsetzung der Umleitung, rechts</title>
+  <rect x="8" y="8" width="84" height="84" rx="5" fill="param(fill) #F7B500" fill-opacity="param(fill-opacity) 1" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.65 66.23Q31.04 66.23 27.53 63Q24.02 59.78 24.02 53.78V33.77H30.72V53.26Q30.72 57.05 32.53 59.02Q34.33 60.98 37.83 60.98Q41.42 60.98 43.35 58.93Q45.28 56.87 45.28 53.03V33.77H51.98V53.44Q51.98 59.53 48.22 62.88Q44.46 66.23 37.65 66.23Z" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/>
+  <g transform="translate(100,0) scale(-1,1)"><path d="M38,76 L38,58" fill="none" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="round"/><path d="M38,60 V42 Q38,32 30,32" fill="none" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="round"/><polygon points="31,23 18,32 31,41" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/></g>
+</svg>

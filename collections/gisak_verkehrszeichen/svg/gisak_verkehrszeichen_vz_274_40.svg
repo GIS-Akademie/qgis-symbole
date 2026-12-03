@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 274-40 Zulässige Höchstgeschwindigkeit 40 km/h</title>
+  <circle cx="50" cy="50" r="46" fill="param(fill) #C1121C" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <circle cx="50" cy="50" r="35" fill="#FFFFFF" stroke="none"/>
+  <path d="M46.33 58.9V65.01H40.62V58.9H26.97V54.41L39.64 35.01H46.33V54.45H50.33V58.9ZM40.62 44.63Q40.62 43.48 40.7 42.14Q40.77 40.8 40.81 40.42Q40.26 41.61 38.81 43.87L31.85 54.45H40.62ZM73.03 50Q73.03 57.6 70.42 61.52Q67.81 65.44 62.59 65.44Q52.29 65.44 52.29 50Q52.29 44.61 53.42 41.21Q54.55 37.8 56.8 36.18Q59.06 34.56 62.76 34.56Q68.09 34.56 70.56 38.42Q73.03 42.27 73.03 50ZM67.02 50Q67.02 45.85 66.62 43.55Q66.21 41.25 65.32 40.25Q64.43 39.25 62.72 39.25Q60.91 39.25 59.99 40.26Q59.06 41.27 58.67 43.56Q58.27 45.85 58.27 50Q58.27 54.11 58.69 56.42Q59.1 58.73 60.01 59.73Q60.91 60.73 62.64 60.73Q64.34 60.73 65.27 59.68Q66.19 58.62 66.61 56.3Q67.02 53.98 67.02 50Z" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/>
+</svg>

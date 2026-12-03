@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zusatzzeichen 1050-30 Taxi</title>
+  <rect x="4" y="25" width="92" height="50" rx="5" fill="#FFFFFF" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32.94 44.59V58H29.59V44.59H24.42V42H38.12V44.59ZM51.23 58 49.81 53.91H43.71L42.3 58H38.95L44.78 42H48.73L54.55 58ZM46.76 44.46 46.69 44.71Q46.58 45.12 46.42 45.65Q46.26 46.17 44.46 51.39H49.06L47.48 46.79L47 45.25ZM66.95 58 62.93 51.63 58.91 58H55.37L60.91 49.59L55.83 42H59.37L62.93 47.66L66.48 42H70L65.14 49.59L70.47 58ZM72.23 58V42H75.58V58Z" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/>
+</svg>

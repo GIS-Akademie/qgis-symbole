@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 224 Haltestelle</title>
+  <circle cx="50" cy="50" r="42.5" fill="param(fill) #F7B500" fill-opacity="param(fill-opacity) 1" stroke="#008754" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58.28 69V52.71H41.72V69H33.76V31H41.72V46.13H58.28V31H66.24V69Z" fill="#008754" stroke="none"/>
+</svg>

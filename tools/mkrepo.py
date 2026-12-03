@@ -9,7 +9,7 @@ import glob, os, sys, shutil
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from lib import Ctx, render, find_font
-from sammlungen import PRE, load, raster
+from sammlungen import PRE, load, raster, rand_bericht
 import qstil
 from PIL import Image, ImageDraw, ImageFont
 from lxml import etree
@@ -43,6 +43,10 @@ Kurzfassung:             https://creativecommons.org/licenses/by/4.0/deed.de
 """
 
 MODS = load()  # vor dem Loeschen laden, damit Fehler in den Symboldateien nichts zerstoeren
+for _m in MODS:  # Rand-Regel: kein Inhalt ausserhalb der Schutzzone seines Rahmens
+    _b = rand_bericht(_m)
+    if _b:
+        sys.exit(_b)
 for sub in ("collections",) if IN_PLACE else ("collections", "tools"):
     shutil.rmtree(os.path.join(ROOT, sub), ignore_errors=True)
 os.makedirs(ROOT, exist_ok=True)

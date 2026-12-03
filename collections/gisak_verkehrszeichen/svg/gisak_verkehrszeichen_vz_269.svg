@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 269 Verbot für Fahrzeuge mit wassergefährdender Ladung</title>
+  <circle cx="50" cy="50" r="46" fill="param(fill) #C1121C" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <circle cx="50" cy="50" r="35" fill="#FFFFFF" stroke="none"/>
+  <g transform="translate(10,10) scale(0.8)"><g transform="translate(50,52) scale(0.72) translate(-50,-50)"><rect x="28" y="22" width="44" height="30" rx="12" fill="#EC7C00" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="52" width="48" height="8" rx="1" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/><rect x="28" y="60" width="10" height="8" rx="1" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/><rect x="62" y="60" width="10" height="8" rx="1" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/><path d="M20,78 q5,-4 10,0 t10,0 t10,0 t10,0 t10,0 t10,0" fill="none" stroke="#00538A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20,88 q5,-4 10,0 t10,0 t10,0 t10,0 t10,0 t10,0" fill="none" stroke="#00538A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</svg>

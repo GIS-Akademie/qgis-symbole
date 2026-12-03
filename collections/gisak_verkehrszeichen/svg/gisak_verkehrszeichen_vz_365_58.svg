@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 365-58 Toilette</title>
+  <rect x="16.5" y="3.5" width="67" height="93" rx="6" fill="#FFFFFF" stroke="param(fill) #00538A" stroke-opacity="param(fill-opacity) 1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="7" width="60" height="86" rx="4" fill="param(fill) #00538A" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <rect x="26" y="24" width="48" height="52" rx="2" fill="#FFFFFF" stroke="none"/>
+  <path d="M48.73 57.99H44.77L42.6 48.75Q42.21 47.12 41.93 45.34Q41.66 46.83 41.49 47.6Q41.32 48.38 39.08 57.99H35.11L31 42.02H34.39L36.7 52.33L37.22 54.83Q37.54 53.25 37.84 51.82Q38.14 50.39 40.1 42.02H43.84L45.85 50.52Q46.09 51.47 46.66 54.83L46.94 53.51L47.54 50.91L49.47 42.02H52.86ZM61.88 55.59Q64.91 55.59 66.09 52.55L69 53.65Q68.06 55.96 66.24 57.09Q64.42 58.21 61.88 58.21Q58.03 58.21 55.93 56.03Q53.83 53.85 53.83 49.93Q53.83 46 55.86 43.89Q57.89 41.79 61.74 41.79Q64.55 41.79 66.31 42.91Q68.08 44.04 68.8 46.23L65.85 47.03Q65.48 45.83 64.38 45.12Q63.29 44.41 61.81 44.41Q59.54 44.41 58.37 45.82Q57.19 47.22 57.19 49.93Q57.19 52.69 58.4 54.14Q59.61 55.59 61.88 55.59Z" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/>
+</svg>

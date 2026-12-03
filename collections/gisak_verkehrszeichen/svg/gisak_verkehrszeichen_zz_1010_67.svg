@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zusatzzeichen 1010-67 Wohnmobile</title>
+  <rect x="4" y="25" width="92" height="50" rx="5" fill="#FFFFFF" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(50,50) scale(0.6) translate(-50,-50)"><g transform="translate(0,-2)"><path d="M10,68 V56 L20,54 L26,42 H34 V30 Q34,26 38,26 H86 Q90,26 90,30 V68 Z" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/><polygon points="27,46 34,46 34,54 23,54" fill="#FFFFFF" stroke="none"/><rect x="48" y="36" width="16" height="12" rx="2" fill="#FFFFFF" stroke="none"/><rect x="70" y="36" width="12" height="12" rx="2" fill="#FFFFFF" stroke="none"/><circle cx="28" cy="69" r="9" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="72" cy="69" r="9" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</svg>

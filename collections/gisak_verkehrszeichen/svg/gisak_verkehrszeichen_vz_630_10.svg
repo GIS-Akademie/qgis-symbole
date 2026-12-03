@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 630-10 Parkwarntafel, links vorbei</title>
+  <rect x="12" y="12" width="76" height="76" rx="1.5" fill="#FFFFFF" stroke="param(fill) #C1121C" stroke-opacity="param(fill-opacity) 1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="12,12 12,12 38.37,12 12,30.46" fill="param(fill) #C1121C" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <polygon points="12,48.91 64.73,12 88,12 88,14.17 12,67.37" fill="param(fill) #C1121C" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <polygon points="12,88 12,85.83 88,32.63 88,51.09 35.27,88" fill="param(fill) #C1121C" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <polygon points="61.63,88 88,69.54 88,88 88,88" fill="param(fill) #C1121C" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+</svg>

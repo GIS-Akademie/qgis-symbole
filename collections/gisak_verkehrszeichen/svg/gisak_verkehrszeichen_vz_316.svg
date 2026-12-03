@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 316 Parken und Reisen</title>
+  <rect x="3.5" y="3.5" width="93" height="93" rx="7" fill="#FFFFFF" stroke="param(fill) #00538A" stroke-opacity="param(fill-opacity) 1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="7" y="7" width="86" height="86" rx="4.5" fill="param(fill) #00538A" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <path d="M36.81 45.58Q36.81 47.91 35.75 49.74Q34.69 51.56 32.71 52.56Q30.74 53.56 28.02 53.56H22.04V62.04H17V37.96H27.82Q32.14 37.96 34.47 39.95Q36.81 41.94 36.81 45.58ZM31.73 45.67Q31.73 41.87 27.25 41.87H22.04V49.68H27.39Q29.48 49.68 30.6 48.65Q31.73 47.62 31.73 45.67ZM50.15 52.32V59.29H46.29V52.32H39.47V48.49H46.29V41.52H50.15V48.49H57.02V52.32ZM77.33 62.04 71.74 52.9H65.82V62.04H60.78V37.96H72.81Q77.12 37.96 79.46 39.81Q81.8 41.67 81.8 45.14Q81.8 47.67 80.37 49.5Q78.93 51.34 76.49 51.92L83 62.04ZM76.73 45.34Q76.73 41.87 72.28 41.87H65.82V48.98H72.42Q74.54 48.98 75.63 48.03Q76.73 47.07 76.73 45.34Z" fill="#FFFFFF" stroke="none"/>
+</svg>

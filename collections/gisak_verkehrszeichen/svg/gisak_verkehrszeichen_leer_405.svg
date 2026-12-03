@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 405 Nummernschild für Autobahnen, leer</title>
+  <polygon points="4,50 20,26 80,26 96,50 80,74 20,74" fill="param(fill) #00538A" fill-opacity="param(fill-opacity) 1" stroke="param(fill) #00538A" stroke-opacity="param(fill-opacity) 1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="10,50 22.5,31 77.5,31 90,50 77.5,69 22.5,69" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

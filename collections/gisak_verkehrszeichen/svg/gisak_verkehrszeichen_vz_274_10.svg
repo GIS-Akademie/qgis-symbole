@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 274-10 Zulässige Höchstgeschwindigkeit 10 km/h</title>
+  <circle cx="50" cy="50" r="46" fill="param(fill) #C1121C" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <circle cx="50" cy="50" r="35" fill="#FFFFFF" stroke="none"/>
+  <path d="M28.02 65.01V60.56H35.45V40.1L28.25 44.59V39.89L35.77 35.01H41.43V60.56H48.31V65.01ZM71.98 50Q71.98 57.6 69.38 61.52Q66.77 65.44 61.55 65.44Q51.25 65.44 51.25 50Q51.25 44.61 52.37 41.21Q53.5 37.8 55.76 36.18Q58.02 34.56 61.72 34.56Q67.04 34.56 69.51 38.42Q71.98 42.27 71.98 50ZM65.98 50Q65.98 45.85 65.57 43.55Q65.17 41.25 64.28 40.25Q63.38 39.25 61.68 39.25Q59.87 39.25 58.94 40.26Q58.02 41.27 57.62 43.56Q57.23 45.85 57.23 50Q57.23 54.11 57.64 56.42Q58.06 58.73 58.96 59.73Q59.87 60.73 61.59 60.73Q63.3 60.73 64.22 59.68Q65.15 58.62 65.56 56.3Q65.98 53.98 65.98 50Z" fill="param(outline) #000000" fill-opacity="param(outline-opacity) 1" stroke="none"/>
+</svg>

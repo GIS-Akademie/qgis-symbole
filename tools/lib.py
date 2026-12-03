@@ -3,6 +3,7 @@ Alle Symbole: viewBox 0 0 100 100. Rollen:
   F = Fuellfarbe  (QGIS: param(fill))
   S = Konturfarbe (QGIS: param(outline)), auch fuer dunkle Glyphen
   W = festes Weiss,  N = keine
+  "#RRGGBB" = feste Farbe (nur fuer Zeichen mit vorgeschriebenen Farben, z. B. Verkehrszeichen)
 """
 import math
 import os
@@ -61,6 +62,8 @@ class Ctx:
             return f'fill="param(outline) {self.outline}" fill-opacity="param(outline-opacity) 1"'
         if role == "W":
             return 'fill="#FFFFFF"'
+        if role.startswith("#"):
+            return f'fill="{role}"'
         return 'fill="none"'
 
     def s(self, role, sw, cap="round", dash=None):
@@ -70,6 +73,8 @@ class Ctx:
             col = f'stroke="param(outline) {self.outline}" stroke-opacity="param(outline-opacity) 1"'
         elif role == "F":
             col = f'stroke="param(fill) {self.fill}" stroke-opacity="param(fill-opacity) 1"'
+        elif role.startswith("#"):
+            col = f'stroke="{role}"'
         else:
             col = 'stroke="#FFFFFF"'
         d = f' stroke-dasharray="{dash}"' if dash else ""
@@ -256,6 +261,54 @@ def fit(elems, cx=50, cy=50, k=1.0, a=0):
         tr += f" scale({n(k)})"
     tr += " translate(-50,-50)"
     return [lambda c: f'<g transform="{tr}">' + "".join(e(c) for e in elems) + "</g>"]
+
+
+# ---- Rand-Regel: Inhalt eines Zeichens bleibt in der Schutzzone seines Rahmens ----
+class Frei(list):
+    """Elemente, die bewusst bis an den Rand reichen (Schraegstriche, Trennlinien); von der Rand-Regel ausgenommen."""
+
+
+class Zeichen(list):
+    """Elementliste aus Rahmen, Inhalt und freien Elementen mit Schutzzone fuer den Inhalt.
+    zone: ("kreis", cx, cy, r) oder ("rect", x0, y0, x1, y1) oder ("poly", [(x, y), ...]) (konvex).
+    `+ liste` ergaenzt den Inhalt, `+ Frei(liste)` die freien Elemente. sammlungen.rand_pruefen() prueft die Regel."""
+
+    def __init__(self, rahmen, inhalt=(), zone=None, frei=()):
+        self.rahmen, self.inhalt, self.frei, self.zone = list(rahmen), list(inhalt), list(frei), zone
+        super().__init__(self.rahmen + self.inhalt + self.frei)
+
+    def __add__(self, other):
+        if isinstance(other, Frei):
+            return Zeichen(self.rahmen, self.inhalt, self.zone, self.frei + list(other))
+        return Zeichen(self.rahmen, self.inhalt + list(other), self.zone, self.frei)
+
+
+def zone_poly(zone, k=24):
+    """Schutzzone als Vieleck."""
+    if zone[0] == "kreis":
+        return regpoly(zone[1], zone[2], zone[3], k)
+    if zone[0] == "rect":
+        x0, y0, x1, y1 = zone[1:]
+        return [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
+    return list(zone[1])
+
+
+def zone_mitte(zone):
+    if zone[0] == "kreis":
+        return zone[1], zone[2]
+    pts = zone_poly(zone)
+    return sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)
+
+
+def einpassen(z, k=1.0):
+    """Zeichen als einfache Elementliste; der Inhalt wird um die Mitte der Schutzzone mit k skaliert.
+    Gibt (elemente, gepruefter_inhalt) zurueck."""
+    if k == 1:
+        inhalt = list(z.inhalt)
+    else:
+        mx, my = zone_mitte(z.zone)
+        inhalt = [G(z.inhalt, mx * (1 - k), my * (1 - k), k)]
+    return z.rahmen + inhalt + z.frei, inhalt
 
 
 def pt(cx, cy, r, a):

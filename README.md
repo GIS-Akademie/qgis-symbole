@@ -1,7 +1,7 @@
 # GIS-Akademie Symbolbibliothek für QGIS
 
-1568 Punktsymbole (SVG) sowie 1010 Linien- und Flächensymbole in 26 Sammlungen, aufgebaut als Repository
-für das QGIS-Plugin **Resource Sharing**. Alle Symbole sind Eigenentwicklungen der GIS-Akademie und stehen
+1953 Punktsymbole (SVG) sowie 1050 Linien- und Flächensymbole in 27 Sammlungen, aufgebaut als Repository
+für das QGIS-Plugin **Resource Sharing**. Alle Symbole hat die GIS-Akademie selbst gezeichnet; sie stehen
 unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 
 | Sammlung | ID | Punkte | Linien | Flächen | Inhalt |
@@ -13,6 +13,7 @@ unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 | Landschaftsplanung | `gisak_landschaftsplanung` | 50 | 9 | 18 | Gehölze, Biotop- und Nutzungstypen, Maßnahmen, Landschaftsbild |
 | Grünflächen und Friedhof | `gisak_gruenflaechen` | 80 | 16 | 39 | Baumkataster (Vitalität, Zustand, Baumpflege), Ausstattung, Spiel- und Sportgeräte, Grabarten und Friedhofseinrichtungen, Pflege und Kontrolle, Flächeninhalte, Pflegeklassen, Grabfelder |
 | Verkehr | `gisak_verkehr` | 57 | 16 | 10 | Parken, ÖPNV, Bahn, Rad- und Fußverkehr, Bauwerke, Störungen, Straßen nach Klasse |
+| Verkehrszeichen | `gisak_verkehrszeichen` | 385 | 26 | 14 | Gefahr-, Vorschrift- und Richtzeichen, Verkehrseinrichtungen und Zusatzzeichen nach StVO mit den Nummern des Verkehrszeichenkatalogs, Hinweisschilder für Leitungen, Fahrbahnmarkierungen, Strecken und Bereiche mit Verkehrszeichen |
 | Radverkehr und Mobilität | `gisak_radverkehr` | 59 | 29 | 18 | Abstell- und Serviceanlagen, Sharing, Mobilstation, Zählung, Mängel, Knoten und Wegweisung, Maßnahmen, Führungsformen des Radverkehrs, Radnetz |
 | Wasserwirtschaft | `gisak_wasser` | 101 | 50 | 38 | Messstellen, Anlagen, Armaturen, Kanalnetz, Gewässerbauwerke, Gebiete, Starkregengefahren, Gewässerökologie (Zustand, Strukturgüte, Durchgängigkeit, Maßnahmen) |
 | Vermessung | `gisak_vermessung` | 43 | 16 | 11 | Grenz- und Festpunkte, Planzeichen, Grenzen, Gebäude, Topografie im Lageplan |
@@ -89,7 +90,7 @@ Sharing mit `Connection to github.com timed out` scheitert.
    (Selbst bauen: `python tools\mkplugin.py`, das ZIP liegt danach unter `dist\`.)
 2. In QGIS **Erweiterungen › Erweiterungen verwalten und installieren › Aus ZIP installieren** wählen.
 3. Beim ersten Start erscheint die Liste der Sammlungen; angehakte werden in die Symbolauswahl eingetragen
-   (alle 26 Sammlungen: etwa eine Viertelminute). Später erreichbar über **Erweiterungen › GIS-Akademie Symbole ›
+   (alle 27 Sammlungen: etwa eine Viertelminute). Später erreichbar über **Erweiterungen › GIS-Akademie Symbole ›
    Sammlungen auswählen …**.
 
 Die Symbole heißen wie oben, nur ohne den Klammerzusatz von Resource Sharing. Jede Sammlung hat genau ein
@@ -134,6 +135,7 @@ angelegt, die Symbole sind also für den Druckmaßstab gedacht.
 | Landschaftsplanung | Hecke, Baumreihe, Allee, Ufergehölz, Gewässer, Trockenmauer, Zaun, Sichtachse | Wald, Grünland, Acker, Feuchtbiotope, Gewässer, Maßnahmenflächen |
 | Grünflächen und Friedhof | Wege, Hecken, Zaun, Mauer, Einfassung, Bewässerungsleitung, Pflegegrenzen, Baumschutzzaun, Grabfeldgrenze, Grabreihe | Rasen, Wiese, Beete, Gehölzflächen, Beläge, Spielsand, Pflegeklassen 1 bis 4, Kronentrauf- und Wurzelschutzbereich, Grabfelder nach Art, Belegung der Gräber |
 | Verkehr | Straßen nach Klasse, Rad- und Fußweg, Bahn, Bus, Fähre, Baustelle, Umleitung, Sperrung | Park- und Verkehrsflächen, Zonen, Baustellen- und Sperrbereich |
+| Verkehrszeichen | Fahrbahnmarkierungen (Zeichen 294 bis 299, 340, 341, 342, vorübergehend gelb), Absperrschranke, Leitbaken, Leitkegel, Leitpfosten, Strecken mit Haltverbot, Parken, Tempo, Überholverbot, Einbahnstraße, Umleitung | Fußgängerüberweg, Sperrfläche, Fahrbahn, Parkstände, Ladebereich, Haltestelle, Taxenstand, Arbeitsstelle, Haltverbotsbereiche, Umweltzone, Fahrradzone |
 | Radverkehr und Mobilität | Führungsformen (Radschnellverbindung, Radweg, Radfahrstreifen, Schutzstreifen, Fahrradstraße, Mischverkehr), Radnetz, Netzlücke, Zustand der Oberfläche, Radverkehrsstärke | Fahrradzone, Abstell- und Sharingflächen, Erreichbarkeit in vier Stufen, Unfallhäufungs- und Maßnahmenbereich, Tempo-30-Zone |
 | Wasserwirtschaft | Trinkwasserleitungen, Schmutz-, Regen- und Mischwasserkanal mit Fließrichtung, Gewässer, Deich, Starkregen: Fließgeschwindigkeit in vier Klassen, Fließweg, Notwasserweg, Gewässerökologie: ökologischer Zustand und Potenzial, chemischer Zustand, Strukturklassen 1 bis 7, Strahlursprung, Randstreifen | Schutzgebietszonen, Überschwemmungs- und Risikogebiet, Einzugs- und Entwässerungsgebiete, Starkregen: Überflutungstiefe in vier Klassen, Überflutungsausdehnung für drei Szenarien, Gewässerökologie: Zustand der Seen und Grundwasserkörper, Aue, Entwicklungskorridor |
 | Vermessung | Flurstücks-, Flur-, Gemarkungs- und Gemeindegrenze, Höhenlinien, Böschung, Zaun, Mauer, Hecke | Flurstück, Gebäude nach Art, geplant, abgebrochen, befestigte Fläche |
@@ -179,6 +181,7 @@ zu welcher Gruppe ein Symbol gehört.
 | Landschaftsplanung | grün, Wasser blau | Draufsicht = Gehölz, Quadrat = Biotop- oder Nutzungstyp, gestricheltes Quadrat = Maßnahme, Kreis = Landschaftsbild | Bestands- und Maßnahmenpläne der Landschaftsplanung |
 | Grünflächen und Friedhof | maigrün; Vitalitätsstufen im Baumkataster grün, gelb, orange, rot | Baumkrone in Draufsicht = Baumkataster (`bk_`), Quadrat = Ausstattung (`aus_`), Kreis = Spiel- und Sportgerät (`spiel_`), Sechseck = Friedhof (`fh_`), Raute = Pflege und Kontrolle (`pfl_`) | kommunale Grünflächen-, Baum-, Spielplatz- und Friedhofskataster; Baumkataster: Vitalitätsstufen nach Roloff, Leistungen der ZTV-Baumpflege |
 | Verkehr | weißes Sinnbild auf farbigem Quadrat | blau = Anlage oder Angebot, orange = Baustelle und Störung, rot = Sperrung und Beschränkung | Hinweiszeichen der StVO, amtliche Stadt- und Verkehrskarten |
+| Verkehrszeichen | echte Farben des Zeichens (rot, blau, gelb, weiß; Ende-Zeichen grau) | echte Form des Zeichens ohne zusätzlichen Rahmen; Dateiname = Nummer (`vz_274_30`, Punkt als `p`: `vz_274p1`), `zz_` = Zusatzzeichen, `leer_` = Schild ohne Inhalt als Hintergrund für Beschriftungen, `hs_` = Hinweisschild; Sinnbild, Pfeil und Schrift halten Abstand zum Rand ihres Feldes (wird beim Erzeugen geprüft) | Anlagen 1 bis 4 der StVO, Verkehrszeichenkatalog (VzKat 2017) |
 | Radverkehr und Mobilität | magenta; Mischverkehr grau, Zustand grün, gelb, rot | Quadrat = Anlage oder Angebot (`anl_`), Kreis = Erhebung (`erh_`), Raute = Mangel (`mg_`), Sechseck = Knoten und Wegweisung (`kn_`), gestricheltes Quadrat = Maßnahme (`mas_`) | Führungsformen nach StVO und ERA, Bestands- und Mängelkarten kommunaler Radverkehrskonzepte |
 | Wasserwirtschaft | blau | Kreis = Messstelle, Quadrat = Anlage oder Bauwerk, Raute = Gebiet, ohne Rahmen = Armatur auf der Leitung; Starkregen mit Präfix `sr_`, Gewässerökologie mit Präfix `oek_` (Maßnahmen im gestrichelten Quadrat) | Leitungs- und Kanalnetzpläne (DIN 2425), übliche Kurzzeichen; Starkregen: Leitfaden Kommunales Starkregenrisikomanagement in Baden-Württemberg; Gewässerökologie: Zustandsklassen der Wasserrahmenrichtlinie, Strukturklassen der LAWA |
 | Vermessung | schwarz-weiß | geometrische Grundformen ohne Rahmen | Liegenschaftskarte, Vermessungsriss (DIN 18702) |
@@ -304,6 +307,15 @@ Für die Beschriftung der Vorschaubilder genügt notfalls Arial.
   Radverkehrsanlagen (ERA); die ERA lag nicht vor. Zeichen, Linienarten und Farben sind nirgends festgelegt und
   eigene Entwürfe. Die Stufen der Radverkehrsstärke, des Zustands und der Erreichbarkeit sind nicht an Kennwerte
   gebunden.
+- **Verkehrszeichen:** Nummern und Bezeichnungen folgen dem Verkehrszeichenkatalog von 2017 mit den Nachträgen
+  bis 2020, abgeglichen mit den Anlagen 1 bis 4 der StVO (gesetze-im-internet.de) und der Bildtafel der Verkehrszeichen bei
+  Wikipedia; der Katalog selbst lag im Wortlaut nicht vor. Die Zeichen sind vereinfacht nachgezeichnet (Schrift Liberation
+  Sans statt der Verkehrsschrift DIN 1451, Sinnbilder in eigener Zeichnung) und für Karten gedacht, nicht als
+  Vorlage für die Herstellung von Schildern. Verkehrszeichen selbst sind nach Auskunft der Bundesanstalt für
+  Straßen- und Verkehrswesen urheberrechtlich nicht geschützt; die Lizenz CC BY 4.0 bezieht sich auf unsere
+  Zeichnungen. Enthalten ist eine Auswahl (bei Höchstgeschwindigkeiten und Zusatzzeichen die gängigen Werte,
+  keine Wegweiser mit Ortsnamen und keine Verkehrslenkungstafeln). Die Hinweisschilder für Leitungen zeigen nur
+  das übliche Schema, die Normen DIN 4066 bis 4069 lagen nicht vor.
 - **Grünflächen und Friedhof:** Für Grünflächen-, Spielplatz- und Friedhofskataster gibt es keine einheitliche
   Darstellung; Zeichen, Flächeninhalte und Pflegeklassen sind eigene Entwürfe.
 - **Stadtklima:** Die Gliederung in Klimatope, Kaltluft- und Luftaustauschprozesse und Planungshinweise lehnt

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100" height="100" viewBox="0 0 100 100">
+  <title>Zeichen 307 Ende der Vorfahrtstraße</title>
+  <polygon points="50,4 96,50 50,96 4,50" fill="#FFFFFF" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="50,19 81,50 50,81 19,50" fill="param(fill) #F7B500" fill-opacity="param(fill-opacity) 1" stroke="none"/>
+  <path d="M24.53,65.85 L65.85,24.53" fill="none" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M26.52,68.67 L68.67,26.52" fill="none" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M28.79,71.21 L71.21,28.79" fill="none" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M31.33,73.48 L73.48,31.33" fill="none" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M34.15,75.47 L75.47,34.15" fill="none" stroke="param(outline) #000000" stroke-opacity="param(outline-opacity) 1" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round"/>
+</svg>

@@ -2067,6 +2067,441 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | Verkehr: Sperrbereich | Fläche |
 | Verkehr: Halteverbotszone | Fläche |
 
+## Verkehrszeichen (`gisak_verkehrszeichen`, 385 Symbole)
+
+| Datei | Bedeutung |
+|---|---|
+| `gisak_verkehrszeichen_vz_101.svg` | Zeichen 101 Gefahrstelle |
+| `gisak_verkehrszeichen_vz_101_10.svg` | Zeichen 101-10 Flugbetrieb |
+| `gisak_verkehrszeichen_vz_101_11.svg` | Zeichen 101-11 Fußgängerüberweg |
+| `gisak_verkehrszeichen_vz_101_12.svg` | Zeichen 101-12 Viehtrieb |
+| `gisak_verkehrszeichen_vz_101_13.svg` | Zeichen 101-13 Reiter |
+| `gisak_verkehrszeichen_vz_101_14.svg` | Zeichen 101-14 Amphibienwanderung |
+| `gisak_verkehrszeichen_vz_101_15.svg` | Zeichen 101-15 Steinschlag |
+| `gisak_verkehrszeichen_vz_101_51.svg` | Zeichen 101-51 Schnee- oder Eisglätte |
+| `gisak_verkehrszeichen_vz_101_52.svg` | Zeichen 101-52 Splitt, Schotter |
+| `gisak_verkehrszeichen_vz_101_53.svg` | Zeichen 101-53 Ufer |
+| `gisak_verkehrszeichen_vz_101_55.svg` | Zeichen 101-55 Bewegliche Brücke |
+| `gisak_verkehrszeichen_vz_102.svg` | Zeichen 102 Kreuzung oder Einmündung mit Vorfahrt von rechts |
+| `gisak_verkehrszeichen_vz_103_10.svg` | Zeichen 103-10 Kurve links |
+| `gisak_verkehrszeichen_vz_103_20.svg` | Zeichen 103-20 Kurve rechts |
+| `gisak_verkehrszeichen_vz_105_10.svg` | Zeichen 105-10 Doppelkurve, zunächst links |
+| `gisak_verkehrszeichen_vz_105_20.svg` | Zeichen 105-20 Doppelkurve, zunächst rechts |
+| `gisak_verkehrszeichen_vz_108_10.svg` | Zeichen 108-10 Gefälle 10 % |
+| `gisak_verkehrszeichen_vz_110_12.svg` | Zeichen 110-12 Steigung 12 % |
+| `gisak_verkehrszeichen_vz_112.svg` | Zeichen 112 Unebene Fahrbahn |
+| `gisak_verkehrszeichen_vz_114.svg` | Zeichen 114 Schleuder- oder Rutschgefahr |
+| `gisak_verkehrszeichen_vz_117_10.svg` | Zeichen 117-10 Seitenwind von rechts |
+| `gisak_verkehrszeichen_vz_117_20.svg` | Zeichen 117-20 Seitenwind von links |
+| `gisak_verkehrszeichen_vz_120.svg` | Zeichen 120 Verengte Fahrbahn |
+| `gisak_verkehrszeichen_vz_121_10.svg` | Zeichen 121-10 Einseitig verengte Fahrbahn, Verengung rechts |
+| `gisak_verkehrszeichen_vz_121_20.svg` | Zeichen 121-20 Einseitig verengte Fahrbahn, Verengung links |
+| `gisak_verkehrszeichen_vz_123.svg` | Zeichen 123 Arbeitsstelle |
+| `gisak_verkehrszeichen_vz_124.svg` | Zeichen 124 Stau |
+| `gisak_verkehrszeichen_vz_125.svg` | Zeichen 125 Gegenverkehr |
+| `gisak_verkehrszeichen_vz_131.svg` | Zeichen 131 Lichtzeichenanlage |
+| `gisak_verkehrszeichen_vz_133_10.svg` | Zeichen 133-10 Fußgänger |
+| `gisak_verkehrszeichen_vz_136_10.svg` | Zeichen 136-10 Kinder |
+| `gisak_verkehrszeichen_vz_138_10.svg` | Zeichen 138-10 Radverkehr |
+| `gisak_verkehrszeichen_vz_142_10.svg` | Zeichen 142-10 Wildwechsel |
+| `gisak_verkehrszeichen_vz_151.svg` | Zeichen 151 Bahnübergang |
+| `gisak_verkehrszeichen_vz_156_10.svg` | Zeichen 156-10 Bahnübergang mit dreistreifiger Bake, Aufstellung rechts |
+| `gisak_verkehrszeichen_vz_157_10.svg` | Zeichen 157-10 Dreistreifige Bake (240 m), Aufstellung rechts |
+| `gisak_verkehrszeichen_vz_157_20.svg` | Zeichen 157-20 Dreistreifige Bake (240 m), Aufstellung links |
+| `gisak_verkehrszeichen_vz_159_10.svg` | Zeichen 159-10 Zweistreifige Bake (160 m), Aufstellung rechts |
+| `gisak_verkehrszeichen_vz_159_20.svg` | Zeichen 159-20 Zweistreifige Bake (160 m), Aufstellung links |
+| `gisak_verkehrszeichen_vz_162_10.svg` | Zeichen 162-10 Einstreifige Bake (80 m), Aufstellung rechts |
+| `gisak_verkehrszeichen_vz_162_20.svg` | Zeichen 162-20 Einstreifige Bake (80 m), Aufstellung links |
+| `gisak_verkehrszeichen_vz_201_50.svg` | Zeichen 201-50 Andreaskreuz, stehend |
+| `gisak_verkehrszeichen_vz_201_52.svg` | Zeichen 201-52 Andreaskreuz, liegend |
+| `gisak_verkehrszeichen_vz_205.svg` | Zeichen 205 Vorfahrt gewähren |
+| `gisak_verkehrszeichen_vz_206.svg` | Zeichen 206 Halt. Vorfahrt gewähren |
+| `gisak_verkehrszeichen_vz_208.svg` | Zeichen 208 Vorrang des Gegenverkehrs |
+| `gisak_verkehrszeichen_vz_209.svg` | Zeichen 209 Vorgeschriebene Fahrtrichtung rechts |
+| `gisak_verkehrszeichen_vz_209_10.svg` | Zeichen 209-10 Vorgeschriebene Fahrtrichtung links |
+| `gisak_verkehrszeichen_vz_209_30.svg` | Zeichen 209-30 Vorgeschriebene Fahrtrichtung geradeaus |
+| `gisak_verkehrszeichen_vz_211.svg` | Zeichen 211 Vorgeschriebene Fahrtrichtung hier rechts |
+| `gisak_verkehrszeichen_vz_211_10.svg` | Zeichen 211-10 Vorgeschriebene Fahrtrichtung hier links |
+| `gisak_verkehrszeichen_vz_214.svg` | Zeichen 214 Vorgeschriebene Fahrtrichtung geradeaus oder rechts |
+| `gisak_verkehrszeichen_vz_214_10.svg` | Zeichen 214-10 Vorgeschriebene Fahrtrichtung geradeaus oder links |
+| `gisak_verkehrszeichen_vz_214_30.svg` | Zeichen 214-30 Vorgeschriebene Fahrtrichtung rechts oder links |
+| `gisak_verkehrszeichen_vz_215.svg` | Zeichen 215 Kreisverkehr |
+| `gisak_verkehrszeichen_vz_220_10.svg` | Zeichen 220-10 Einbahnstraße, linksweisend |
+| `gisak_verkehrszeichen_vz_220_20.svg` | Zeichen 220-20 Einbahnstraße, rechtsweisend |
+| `gisak_verkehrszeichen_vz_222.svg` | Zeichen 222 Vorgeschriebene Vorbeifahrt rechts vorbei |
+| `gisak_verkehrszeichen_vz_222_10.svg` | Zeichen 222-10 Vorgeschriebene Vorbeifahrt links vorbei |
+| `gisak_verkehrszeichen_vz_223p1_50.svg` | Zeichen 223.1-50 Seitenstreifen befahren |
+| `gisak_verkehrszeichen_vz_223p2_50.svg` | Zeichen 223.2-50 Seitenstreifen nicht mehr befahren |
+| `gisak_verkehrszeichen_vz_223p3_50.svg` | Zeichen 223.3-50 Seitenstreifen räumen |
+| `gisak_verkehrszeichen_vz_224.svg` | Zeichen 224 Haltestelle |
+| `gisak_verkehrszeichen_vz_229.svg` | Zeichen 229 Taxenstand |
+| `gisak_verkehrszeichen_vz_229_10.svg` | Zeichen 229-10 Taxenstand, Anfang (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_229_20.svg` | Zeichen 229-20 Taxenstand, Ende (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_229_30.svg` | Zeichen 229-30 Taxenstand, Mitte |
+| `gisak_verkehrszeichen_vz_230.svg` | Zeichen 230 Ladebereich |
+| `gisak_verkehrszeichen_vz_230_10.svg` | Zeichen 230-10 Ladebereich, Anfang (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_230_20.svg` | Zeichen 230-20 Ladebereich, Ende (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_230_30.svg` | Zeichen 230-30 Ladebereich, Mitte |
+| `gisak_verkehrszeichen_vz_237.svg` | Zeichen 237 Radweg |
+| `gisak_verkehrszeichen_vz_238.svg` | Zeichen 238 Reitweg |
+| `gisak_verkehrszeichen_vz_239.svg` | Zeichen 239 Gehweg |
+| `gisak_verkehrszeichen_vz_240.svg` | Zeichen 240 Gemeinsamer Geh- und Radweg |
+| `gisak_verkehrszeichen_vz_241_30.svg` | Zeichen 241-30 Getrennter Rad- und Gehweg, Radweg links |
+| `gisak_verkehrszeichen_vz_241_31.svg` | Zeichen 241-31 Getrennter Rad- und Gehweg, Radweg rechts |
+| `gisak_verkehrszeichen_vz_242p1.svg` | Zeichen 242.1 Beginn einer Fußgängerzone |
+| `gisak_verkehrszeichen_vz_242p2.svg` | Zeichen 242.2 Ende einer Fußgängerzone |
+| `gisak_verkehrszeichen_vz_244p1.svg` | Zeichen 244.1 Beginn einer Fahrradstraße |
+| `gisak_verkehrszeichen_vz_244p2.svg` | Zeichen 244.2 Ende einer Fahrradstraße |
+| `gisak_verkehrszeichen_vz_244p3.svg` | Zeichen 244.3 Beginn einer Fahrradzone |
+| `gisak_verkehrszeichen_vz_244p4.svg` | Zeichen 244.4 Ende einer Fahrradzone |
+| `gisak_verkehrszeichen_vz_245.svg` | Zeichen 245 Bussonderfahrstreifen |
+| `gisak_verkehrszeichen_vz_250.svg` | Zeichen 250 Verbot für Fahrzeuge aller Art |
+| `gisak_verkehrszeichen_vz_251.svg` | Zeichen 251 Verbot für Kraftwagen |
+| `gisak_verkehrszeichen_vz_253.svg` | Zeichen 253 Verbot für Kraftfahrzeuge über 3,5 t |
+| `gisak_verkehrszeichen_vz_254.svg` | Zeichen 254 Verbot für Radverkehr |
+| `gisak_verkehrszeichen_vz_255.svg` | Zeichen 255 Verbot für Krafträder |
+| `gisak_verkehrszeichen_vz_257_50.svg` | Zeichen 257-50 Verbot für Mofas |
+| `gisak_verkehrszeichen_vz_257_51.svg` | Zeichen 257-51 Verbot für Reiter |
+| `gisak_verkehrszeichen_vz_257_53.svg` | Zeichen 257-53 Verbot für Viehtrieb |
+| `gisak_verkehrszeichen_vz_257_54.svg` | Zeichen 257-54 Verbot für Kraftomnibusse |
+| `gisak_verkehrszeichen_vz_257_55.svg` | Zeichen 257-55 Verbot für Personenkraftwagen |
+| `gisak_verkehrszeichen_vz_257_56.svg` | Zeichen 257-56 Verbot für Personenkraftwagen mit Anhänger |
+| `gisak_verkehrszeichen_vz_257_57.svg` | Zeichen 257-57 Verbot für Lastkraftwagen mit Anhänger |
+| `gisak_verkehrszeichen_vz_257_58.svg` | Zeichen 257-58 Verbot für Kraftfahrzeuge und Züge bis 25 km/h |
+| `gisak_verkehrszeichen_vz_257_59.svg` | Zeichen 257-59 Verbot für Elektrokleinstfahrzeuge |
+| `gisak_verkehrszeichen_vz_259.svg` | Zeichen 259 Verbot für Fußgänger |
+| `gisak_verkehrszeichen_vz_260.svg` | Zeichen 260 Verbot für Kraftfahrzeuge |
+| `gisak_verkehrszeichen_vz_261.svg` | Zeichen 261 Verbot für kennzeichnungspflichtige Kraftfahrzeuge mit gefährlichen Gütern |
+| `gisak_verkehrszeichen_vz_262.svg` | Zeichen 262 Tatsächliche Masse (Beispiel 5,5 t) |
+| `gisak_verkehrszeichen_vz_263.svg` | Zeichen 263 Tatsächliche Achslast (Beispiel 8 t) |
+| `gisak_verkehrszeichen_vz_264.svg` | Zeichen 264 Tatsächliche Breite (Beispiel 2 m) |
+| `gisak_verkehrszeichen_vz_265.svg` | Zeichen 265 Tatsächliche Höhe (Beispiel 3,8 m) |
+| `gisak_verkehrszeichen_vz_266.svg` | Zeichen 266 Tatsächliche Länge (Beispiel 10 m) |
+| `gisak_verkehrszeichen_vz_267.svg` | Zeichen 267 Verbot der Einfahrt |
+| `gisak_verkehrszeichen_vz_268.svg` | Zeichen 268 Schneeketten vorgeschrieben |
+| `gisak_verkehrszeichen_vz_269.svg` | Zeichen 269 Verbot für Fahrzeuge mit wassergefährdender Ladung |
+| `gisak_verkehrszeichen_vz_270p1.svg` | Zeichen 270.1 Beginn einer Verkehrsverbotszone zur Verminderung schädlicher Luftverunreinigungen (Umweltzone) |
+| `gisak_verkehrszeichen_vz_270p2.svg` | Zeichen 270.2 Ende einer Verkehrsverbotszone zur Verminderung schädlicher Luftverunreinigungen (Umweltzone) |
+| `gisak_verkehrszeichen_vz_272.svg` | Zeichen 272 Verbot des Wendens |
+| `gisak_verkehrszeichen_vz_273.svg` | Zeichen 273 Verbot des Unterschreitens des angegebenen Mindestabstands (Beispiel 70 m) |
+| `gisak_verkehrszeichen_vz_274_5.svg` | Zeichen 274-5 Zulässige Höchstgeschwindigkeit 5 km/h |
+| `gisak_verkehrszeichen_vz_274_10.svg` | Zeichen 274-10 Zulässige Höchstgeschwindigkeit 10 km/h |
+| `gisak_verkehrszeichen_vz_274_20.svg` | Zeichen 274-20 Zulässige Höchstgeschwindigkeit 20 km/h |
+| `gisak_verkehrszeichen_vz_274_30.svg` | Zeichen 274-30 Zulässige Höchstgeschwindigkeit 30 km/h |
+| `gisak_verkehrszeichen_vz_274_40.svg` | Zeichen 274-40 Zulässige Höchstgeschwindigkeit 40 km/h |
+| `gisak_verkehrszeichen_vz_274_50.svg` | Zeichen 274-50 Zulässige Höchstgeschwindigkeit 50 km/h |
+| `gisak_verkehrszeichen_vz_274_60.svg` | Zeichen 274-60 Zulässige Höchstgeschwindigkeit 60 km/h |
+| `gisak_verkehrszeichen_vz_274_70.svg` | Zeichen 274-70 Zulässige Höchstgeschwindigkeit 70 km/h |
+| `gisak_verkehrszeichen_vz_274_80.svg` | Zeichen 274-80 Zulässige Höchstgeschwindigkeit 80 km/h |
+| `gisak_verkehrszeichen_vz_274_90.svg` | Zeichen 274-90 Zulässige Höchstgeschwindigkeit 90 km/h |
+| `gisak_verkehrszeichen_vz_274_100.svg` | Zeichen 274-100 Zulässige Höchstgeschwindigkeit 100 km/h |
+| `gisak_verkehrszeichen_vz_274_110.svg` | Zeichen 274-110 Zulässige Höchstgeschwindigkeit 110 km/h |
+| `gisak_verkehrszeichen_vz_274_120.svg` | Zeichen 274-120 Zulässige Höchstgeschwindigkeit 120 km/h |
+| `gisak_verkehrszeichen_vz_274_130.svg` | Zeichen 274-130 Zulässige Höchstgeschwindigkeit 130 km/h |
+| `gisak_verkehrszeichen_vz_274p1.svg` | Zeichen 274.1 Beginn einer Tempo-30-Zone |
+| `gisak_verkehrszeichen_vz_274p1_20.svg` | Zeichen 274.1-20 Beginn einer Tempo-20-Zone |
+| `gisak_verkehrszeichen_vz_274p2.svg` | Zeichen 274.2 Ende einer Tempo-30-Zone |
+| `gisak_verkehrszeichen_vz_274p2_20.svg` | Zeichen 274.2-20 Ende einer Tempo-20-Zone |
+| `gisak_verkehrszeichen_vz_275_30.svg` | Zeichen 275-30 Vorgeschriebene Mindestgeschwindigkeit 30 km/h |
+| `gisak_verkehrszeichen_vz_276.svg` | Zeichen 276 Überholverbot für Kraftfahrzeuge aller Art |
+| `gisak_verkehrszeichen_vz_277.svg` | Zeichen 277 Überholverbot für Kraftfahrzeuge über 3,5 t |
+| `gisak_verkehrszeichen_vz_277p1.svg` | Zeichen 277.1 Verbot des Überholens von einspurigen Fahrzeugen für mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen |
+| `gisak_verkehrszeichen_vz_278_30.svg` | Zeichen 278-30 Ende der zulässigen Höchstgeschwindigkeit 30 km/h |
+| `gisak_verkehrszeichen_vz_278_40.svg` | Zeichen 278-40 Ende der zulässigen Höchstgeschwindigkeit 40 km/h |
+| `gisak_verkehrszeichen_vz_278_50.svg` | Zeichen 278-50 Ende der zulässigen Höchstgeschwindigkeit 50 km/h |
+| `gisak_verkehrszeichen_vz_278_60.svg` | Zeichen 278-60 Ende der zulässigen Höchstgeschwindigkeit 60 km/h |
+| `gisak_verkehrszeichen_vz_278_70.svg` | Zeichen 278-70 Ende der zulässigen Höchstgeschwindigkeit 70 km/h |
+| `gisak_verkehrszeichen_vz_278_80.svg` | Zeichen 278-80 Ende der zulässigen Höchstgeschwindigkeit 80 km/h |
+| `gisak_verkehrszeichen_vz_278_100.svg` | Zeichen 278-100 Ende der zulässigen Höchstgeschwindigkeit 100 km/h |
+| `gisak_verkehrszeichen_vz_278_120.svg` | Zeichen 278-120 Ende der zulässigen Höchstgeschwindigkeit 120 km/h |
+| `gisak_verkehrszeichen_vz_279_30.svg` | Zeichen 279-30 Ende der vorgeschriebenen Mindestgeschwindigkeit 30 km/h |
+| `gisak_verkehrszeichen_vz_280.svg` | Zeichen 280 Ende des Überholverbots für Kraftfahrzeuge aller Art |
+| `gisak_verkehrszeichen_vz_281.svg` | Zeichen 281 Ende des Überholverbots für Kraftfahrzeuge über 3,5 t |
+| `gisak_verkehrszeichen_vz_281p1.svg` | Zeichen 281.1 Ende des Verbots des Überholens von einspurigen Fahrzeugen |
+| `gisak_verkehrszeichen_vz_282.svg` | Zeichen 282 Ende sämtlicher streckenbezogener Geschwindigkeitsbeschränkungen und Überholverbote |
+| `gisak_verkehrszeichen_vz_283.svg` | Zeichen 283 Absolutes Haltverbot |
+| `gisak_verkehrszeichen_vz_283_10.svg` | Zeichen 283-10 Absolutes Haltverbot, Anfang (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_283_20.svg` | Zeichen 283-20 Absolutes Haltverbot, Ende (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_283_30.svg` | Zeichen 283-30 Absolutes Haltverbot, Mitte |
+| `gisak_verkehrszeichen_vz_286.svg` | Zeichen 286 Eingeschränktes Haltverbot |
+| `gisak_verkehrszeichen_vz_286_10.svg` | Zeichen 286-10 Eingeschränktes Haltverbot, Anfang (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_286_20.svg` | Zeichen 286-20 Eingeschränktes Haltverbot, Ende (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_286_30.svg` | Zeichen 286-30 Eingeschränktes Haltverbot, Mitte |
+| `gisak_verkehrszeichen_vz_290p1.svg` | Zeichen 290.1 Beginn eines eingeschränkten Haltverbots für eine Zone |
+| `gisak_verkehrszeichen_vz_290p2.svg` | Zeichen 290.2 Ende eines eingeschränkten Haltverbots für eine Zone |
+| `gisak_verkehrszeichen_vz_301.svg` | Zeichen 301 Vorfahrt |
+| `gisak_verkehrszeichen_vz_306.svg` | Zeichen 306 Vorfahrtstraße |
+| `gisak_verkehrszeichen_vz_307.svg` | Zeichen 307 Ende der Vorfahrtstraße |
+| `gisak_verkehrszeichen_vz_308.svg` | Zeichen 308 Vorrang vor dem Gegenverkehr |
+| `gisak_verkehrszeichen_vz_310.svg` | Zeichen 310 Ortstafel Vorderseite (Beispiel) |
+| `gisak_verkehrszeichen_vz_311.svg` | Zeichen 311 Ortstafel Rückseite (Beispiel) |
+| `gisak_verkehrszeichen_vz_311p1.svg` | Zeichen 311.1 Ortstafel Rückseite ohne Zielangabe (Beispiel) |
+| `gisak_verkehrszeichen_vz_314.svg` | Zeichen 314 Parken |
+| `gisak_verkehrszeichen_vz_314_10.svg` | Zeichen 314-10 Parken, Anfang (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_314_20.svg` | Zeichen 314-20 Parken, Ende (Aufstellung rechts) |
+| `gisak_verkehrszeichen_vz_314_30.svg` | Zeichen 314-30 Parken, Mitte |
+| `gisak_verkehrszeichen_vz_314_50.svg` | Zeichen 314-50 Parkhaus, Parkgarage |
+| `gisak_verkehrszeichen_vz_314p1.svg` | Zeichen 314.1 Beginn einer Parkraumbewirtschaftungszone |
+| `gisak_verkehrszeichen_vz_314p2.svg` | Zeichen 314.2 Ende einer Parkraumbewirtschaftungszone |
+| `gisak_verkehrszeichen_vz_315_50.svg` | Zeichen 315-50 Parken auf Gehwegen, halb in Fahrtrichtung links |
+| `gisak_verkehrszeichen_vz_315_51.svg` | Zeichen 315-51 Parken auf Gehwegen, halb in Fahrtrichtung links, Anfang |
+| `gisak_verkehrszeichen_vz_315_52.svg` | Zeichen 315-52 Parken auf Gehwegen, halb in Fahrtrichtung links, Ende |
+| `gisak_verkehrszeichen_vz_315_53.svg` | Zeichen 315-53 Parken auf Gehwegen, halb in Fahrtrichtung links, Mitte |
+| `gisak_verkehrszeichen_vz_315_55.svg` | Zeichen 315-55 Parken auf Gehwegen, halb in Fahrtrichtung rechts |
+| `gisak_verkehrszeichen_vz_315_56.svg` | Zeichen 315-56 Parken auf Gehwegen, halb in Fahrtrichtung rechts, Anfang |
+| `gisak_verkehrszeichen_vz_315_57.svg` | Zeichen 315-57 Parken auf Gehwegen, halb in Fahrtrichtung rechts, Ende |
+| `gisak_verkehrszeichen_vz_315_58.svg` | Zeichen 315-58 Parken auf Gehwegen, halb in Fahrtrichtung rechts, Mitte |
+| `gisak_verkehrszeichen_vz_315_60.svg` | Zeichen 315-60 Parken auf Gehwegen, ganz in Fahrtrichtung links |
+| `gisak_verkehrszeichen_vz_315_61.svg` | Zeichen 315-61 Parken auf Gehwegen, ganz in Fahrtrichtung links, Anfang |
+| `gisak_verkehrszeichen_vz_315_62.svg` | Zeichen 315-62 Parken auf Gehwegen, ganz in Fahrtrichtung links, Ende |
+| `gisak_verkehrszeichen_vz_315_63.svg` | Zeichen 315-63 Parken auf Gehwegen, ganz in Fahrtrichtung links, Mitte |
+| `gisak_verkehrszeichen_vz_315_65.svg` | Zeichen 315-65 Parken auf Gehwegen, ganz in Fahrtrichtung rechts |
+| `gisak_verkehrszeichen_vz_315_66.svg` | Zeichen 315-66 Parken auf Gehwegen, ganz in Fahrtrichtung rechts, Anfang |
+| `gisak_verkehrszeichen_vz_315_67.svg` | Zeichen 315-67 Parken auf Gehwegen, ganz in Fahrtrichtung rechts, Ende |
+| `gisak_verkehrszeichen_vz_315_68.svg` | Zeichen 315-68 Parken auf Gehwegen, ganz in Fahrtrichtung rechts, Mitte |
+| `gisak_verkehrszeichen_vz_315_70.svg` | Zeichen 315-70 Parken auf Gehwegen, halb quer zur Fahrtrichtung links |
+| `gisak_verkehrszeichen_vz_315_71.svg` | Zeichen 315-71 Parken auf Gehwegen, halb quer zur Fahrtrichtung links, Anfang |
+| `gisak_verkehrszeichen_vz_315_72.svg` | Zeichen 315-72 Parken auf Gehwegen, halb quer zur Fahrtrichtung links, Ende |
+| `gisak_verkehrszeichen_vz_315_73.svg` | Zeichen 315-73 Parken auf Gehwegen, halb quer zur Fahrtrichtung links, Mitte |
+| `gisak_verkehrszeichen_vz_315_75.svg` | Zeichen 315-75 Parken auf Gehwegen, halb quer zur Fahrtrichtung rechts |
+| `gisak_verkehrszeichen_vz_315_76.svg` | Zeichen 315-76 Parken auf Gehwegen, halb quer zur Fahrtrichtung rechts, Anfang |
+| `gisak_verkehrszeichen_vz_315_77.svg` | Zeichen 315-77 Parken auf Gehwegen, halb quer zur Fahrtrichtung rechts, Ende |
+| `gisak_verkehrszeichen_vz_315_78.svg` | Zeichen 315-78 Parken auf Gehwegen, halb quer zur Fahrtrichtung rechts, Mitte |
+| `gisak_verkehrszeichen_vz_315_80.svg` | Zeichen 315-80 Parken auf Gehwegen, ganz quer zur Fahrtrichtung links |
+| `gisak_verkehrszeichen_vz_315_81.svg` | Zeichen 315-81 Parken auf Gehwegen, ganz quer zur Fahrtrichtung links, Anfang |
+| `gisak_verkehrszeichen_vz_315_82.svg` | Zeichen 315-82 Parken auf Gehwegen, ganz quer zur Fahrtrichtung links, Ende |
+| `gisak_verkehrszeichen_vz_315_83.svg` | Zeichen 315-83 Parken auf Gehwegen, ganz quer zur Fahrtrichtung links, Mitte |
+| `gisak_verkehrszeichen_vz_315_85.svg` | Zeichen 315-85 Parken auf Gehwegen, ganz quer zur Fahrtrichtung rechts |
+| `gisak_verkehrszeichen_vz_315_86.svg` | Zeichen 315-86 Parken auf Gehwegen, ganz quer zur Fahrtrichtung rechts, Anfang |
+| `gisak_verkehrszeichen_vz_315_87.svg` | Zeichen 315-87 Parken auf Gehwegen, ganz quer zur Fahrtrichtung rechts, Ende |
+| `gisak_verkehrszeichen_vz_315_88.svg` | Zeichen 315-88 Parken auf Gehwegen, ganz quer zur Fahrtrichtung rechts, Mitte |
+| `gisak_verkehrszeichen_vz_316.svg` | Zeichen 316 Parken und Reisen |
+| `gisak_verkehrszeichen_vz_316_50.svg` | Zeichen 316-50 Parken und Mitfahren |
+| `gisak_verkehrszeichen_vz_317.svg` | Zeichen 317 Wandererparkplatz |
+| `gisak_verkehrszeichen_vz_318.svg` | Zeichen 318 Parkscheibe |
+| `gisak_verkehrszeichen_vz_325p1.svg` | Zeichen 325.1 Beginn eines verkehrsberuhigten Bereichs |
+| `gisak_verkehrszeichen_vz_325p2.svg` | Zeichen 325.2 Ende eines verkehrsberuhigten Bereichs |
+| `gisak_verkehrszeichen_vz_327.svg` | Zeichen 327 Tunnel |
+| `gisak_verkehrszeichen_vz_328.svg` | Zeichen 328 Nothalte- und Pannenbucht |
+| `gisak_verkehrszeichen_vz_330p1.svg` | Zeichen 330.1 Autobahn |
+| `gisak_verkehrszeichen_vz_330p2.svg` | Zeichen 330.2 Ende der Autobahn |
+| `gisak_verkehrszeichen_vz_331p1.svg` | Zeichen 331.1 Kraftfahrstraße |
+| `gisak_verkehrszeichen_vz_331p2.svg` | Zeichen 331.2 Ende der Kraftfahrstraße |
+| `gisak_verkehrszeichen_vz_333.svg` | Zeichen 333 Ausfahrt von der Autobahn |
+| `gisak_verkehrszeichen_vz_350_10.svg` | Zeichen 350-10 Fußgängerüberweg |
+| `gisak_verkehrszeichen_vz_350p1_10.svg` | Zeichen 350.1-10 Radschnellweg |
+| `gisak_verkehrszeichen_vz_350p2_10.svg` | Zeichen 350.2-10 Ende des Radschnellwegs |
+| `gisak_verkehrszeichen_vz_354.svg` | Zeichen 354 Wasserschutzgebiet |
+| `gisak_verkehrszeichen_vz_356.svg` | Zeichen 356 Verkehrshelfer |
+| `gisak_verkehrszeichen_vz_357.svg` | Zeichen 357 Sackgasse |
+| `gisak_verkehrszeichen_vz_357_50.svg` | Zeichen 357-50 Sackgasse, für Radverkehr und Fußgänger durchlässig |
+| `gisak_verkehrszeichen_vz_358.svg` | Zeichen 358 Erste Hilfe |
+| `gisak_verkehrszeichen_vz_363.svg` | Zeichen 363 Polizei |
+| `gisak_verkehrszeichen_vz_365_50.svg` | Zeichen 365-50 Fernsprecher |
+| `gisak_verkehrszeichen_vz_365_51.svg` | Zeichen 365-51 Notrufsäule |
+| `gisak_verkehrszeichen_vz_365_52.svg` | Zeichen 365-52 Tankstelle |
+| `gisak_verkehrszeichen_vz_365_53.svg` | Zeichen 365-53 Tankstelle mit Autogas |
+| `gisak_verkehrszeichen_vz_365_54.svg` | Zeichen 365-54 Tankstelle mit Erdgas |
+| `gisak_verkehrszeichen_vz_365_55.svg` | Zeichen 365-55 Autobahnhotel |
+| `gisak_verkehrszeichen_vz_365_56.svg` | Zeichen 365-56 Autobahngasthaus |
+| `gisak_verkehrszeichen_vz_365_57.svg` | Zeichen 365-57 Autobahnkiosk |
+| `gisak_verkehrszeichen_vz_365_58.svg` | Zeichen 365-58 Toilette |
+| `gisak_verkehrszeichen_vz_365_59.svg` | Zeichen 365-59 Autobahnkapelle |
+| `gisak_verkehrszeichen_vz_365_60.svg` | Zeichen 365-60 Zelt- und Wohnwagenplatz |
+| `gisak_verkehrszeichen_vz_365_61.svg` | Zeichen 365-61 Informationsstelle |
+| `gisak_verkehrszeichen_vz_365_62.svg` | Zeichen 365-62 Pannenhilfe |
+| `gisak_verkehrszeichen_vz_365_65.svg` | Zeichen 365-65 Ladestation für Elektrofahrzeuge |
+| `gisak_verkehrszeichen_vz_365_66.svg` | Zeichen 365-66 Wasserstofftankstelle |
+| `gisak_verkehrszeichen_vz_365_67.svg` | Zeichen 365-67 Wohnmobilplatz |
+| `gisak_verkehrszeichen_vz_385.svg` | Zeichen 385 Ortshinweistafel (Beispiel) |
+| `gisak_verkehrszeichen_vz_386p1.svg` | Zeichen 386.1 Touristischer Hinweis (Beispiel) |
+| `gisak_verkehrszeichen_vz_390.svg` | Zeichen 390 Mautpflicht nach dem Bundesfernstraßenmautgesetz |
+| `gisak_verkehrszeichen_vz_391.svg` | Zeichen 391 Mautpflichtige Strecke |
+| `gisak_verkehrszeichen_vz_392.svg` | Zeichen 392 Zollstelle |
+| `gisak_verkehrszeichen_vz_394.svg` | Zeichen 394 Laternenring |
+| `gisak_verkehrszeichen_leer_415_10.svg` | Zeichen 415-10 Pfeilwegweiser auf Bundesstraßen, linksweisend, leer |
+| `gisak_verkehrszeichen_leer_415_20.svg` | Zeichen 415-20 Pfeilwegweiser auf Bundesstraßen, rechtsweisend, leer |
+| `gisak_verkehrszeichen_leer_419_10.svg` | Zeichen 419-10 Pfeilwegweiser auf sonstigen Straßen, linksweisend, leer |
+| `gisak_verkehrszeichen_leer_419_20.svg` | Zeichen 419-20 Pfeilwegweiser auf sonstigen Straßen, rechtsweisend, leer |
+| `gisak_verkehrszeichen_leer_430_10.svg` | Zeichen 430-10 Wegweiser zur Autobahn, linksweisend, leer |
+| `gisak_verkehrszeichen_leer_430_20.svg` | Zeichen 430-20 Wegweiser zur Autobahn, rechtsweisend, leer |
+| `gisak_verkehrszeichen_leer_401.svg` | Zeichen 401 Nummernschild für Bundesstraßen, leer |
+| `gisak_verkehrszeichen_leer_405.svg` | Zeichen 405 Nummernschild für Autobahnen, leer |
+| `gisak_verkehrszeichen_leer_410.svg` | Zeichen 410 Nummernschild für Europastraßen, leer |
+| `gisak_verkehrszeichen_leer_437.svg` | Zeichen 437 Straßennamensschild, leer |
+| `gisak_verkehrszeichen_vz_448.svg` | Zeichen 448 Ankündigungstafel, Ausfahrt (Beispiel) |
+| `gisak_verkehrszeichen_vz_450_50.svg` | Zeichen 450-50 Ankündigungsbake, einstreifig (100 m) |
+| `gisak_verkehrszeichen_vz_450_51.svg` | Zeichen 450-51 Ankündigungsbake, zweistreifig (200 m) |
+| `gisak_verkehrszeichen_vz_450_52.svg` | Zeichen 450-52 Ankündigungsbake, dreistreifig (300 m) |
+| `gisak_verkehrszeichen_vz_454_10.svg` | Zeichen 454-10 Umleitungswegweiser, linksweisend |
+| `gisak_verkehrszeichen_vz_454_20.svg` | Zeichen 454-20 Umleitungswegweiser, rechtsweisend |
+| `gisak_verkehrszeichen_vz_455p1_10.svg` | Zeichen 455.1-10 Ankündigung oder Fortsetzung der Umleitung, links |
+| `gisak_verkehrszeichen_vz_455p1_20.svg` | Zeichen 455.1-20 Ankündigung oder Fortsetzung der Umleitung, rechts |
+| `gisak_verkehrszeichen_vz_455p1_30.svg` | Zeichen 455.1-30 Ankündigung oder Fortsetzung der Umleitung, geradeaus |
+| `gisak_verkehrszeichen_vz_457p1.svg` | Zeichen 457.1 Umleitungsankündigung |
+| `gisak_verkehrszeichen_vz_457p2.svg` | Zeichen 457.2 Ende der Umleitung |
+| `gisak_verkehrszeichen_vz_460_50.svg` | Zeichen 460-50 Bedarfsumleitung (Beispiel U 22) |
+| `gisak_verkehrszeichen_vz_600_30.svg` | Zeichen 600-30 Absperrschranke |
+| `gisak_verkehrszeichen_vz_600_60.svg` | Zeichen 600-60 Sperrpfosten |
+| `gisak_verkehrszeichen_vz_605_10.svg` | Zeichen 605-10 Leitbake, Schraffenbake, Aufstellung rechts |
+| `gisak_verkehrszeichen_vz_605_20.svg` | Zeichen 605-20 Leitbake, Schraffenbake, Aufstellung links |
+| `gisak_verkehrszeichen_vz_605_11.svg` | Zeichen 605-11 Leitbake, Pfeilbake, Aufstellung rechts |
+| `gisak_verkehrszeichen_vz_605_21.svg` | Zeichen 605-21 Leitbake, Pfeilbake, Aufstellung links |
+| `gisak_verkehrszeichen_vz_610_40.svg` | Zeichen 610-40 Leitkegel |
+| `gisak_verkehrszeichen_vz_615.svg` | Zeichen 615 Fahrbare Absperrtafel |
+| `gisak_verkehrszeichen_vz_616_31.svg` | Zeichen 616-31 Fahrbare Absperrtafel mit Blinkpfeil |
+| `gisak_verkehrszeichen_vz_620_40.svg` | Zeichen 620-40 Leitpfosten rechts |
+| `gisak_verkehrszeichen_vz_620_41.svg` | Zeichen 620-41 Leitpfosten links |
+| `gisak_verkehrszeichen_vz_625_10.svg` | Zeichen 625-10 Richtungstafel in Kurven, linksweisend |
+| `gisak_verkehrszeichen_vz_625_20.svg` | Zeichen 625-20 Richtungstafel in Kurven, rechtsweisend |
+| `gisak_verkehrszeichen_vz_626_10.svg` | Zeichen 626-10 Leitplatte, Aufstellung rechts |
+| `gisak_verkehrszeichen_vz_626_20.svg` | Zeichen 626-20 Leitplatte, Aufstellung links |
+| `gisak_verkehrszeichen_vz_630_10.svg` | Zeichen 630-10 Parkwarntafel, links vorbei |
+| `gisak_verkehrszeichen_vz_630_20.svg` | Zeichen 630-20 Parkwarntafel, rechts vorbei |
+| `gisak_verkehrszeichen_zz_1000_10.svg` | Zusatzzeichen 1000-10 Richtung, linksweisend |
+| `gisak_verkehrszeichen_zz_1000_20.svg` | Zusatzzeichen 1000-20 Richtung, rechtsweisend |
+| `gisak_verkehrszeichen_zz_1000_30.svg` | Zusatzzeichen 1000-30 Beide Richtungen |
+| `gisak_verkehrszeichen_zz_1000_32.svg` | Zusatzzeichen 1000-32 Radverkehr kreuzt von links und rechts |
+| `gisak_verkehrszeichen_zz_1001_30.svg` | Zusatzzeichen 1001-30 Länge einer Strecke (Beispiel auf 800 m) |
+| `gisak_verkehrszeichen_zz_1002_10.svg` | Zusatzzeichen 1002-10 Verlauf der Vorfahrtstraße, abknickend nach links |
+| `gisak_verkehrszeichen_zz_1002_20.svg` | Zusatzzeichen 1002-20 Verlauf der Vorfahrtstraße, abknickend nach rechts |
+| `gisak_verkehrszeichen_zz_1004_30.svg` | Zusatzzeichen 1004-30 Entfernungsangabe (Beispiel 100 m) |
+| `gisak_verkehrszeichen_zz_1004_32.svg` | Zusatzzeichen 1004-32 Stop in 100 m |
+| `gisak_verkehrszeichen_zz_1006_30.svg` | Zusatzzeichen 1006-30 Schleudergefahr für Wohnwagengespanne |
+| `gisak_verkehrszeichen_zz_1007_30.svg` | Zusatzzeichen 1007-30 Ölspur |
+| `gisak_verkehrszeichen_zz_1007_32.svg` | Zusatzzeichen 1007-32 Rollsplitt |
+| `gisak_verkehrszeichen_zz_1007_33.svg` | Zusatzzeichen 1007-33 Baustellenausfahrt |
+| `gisak_verkehrszeichen_zz_1007_34.svg` | Zusatzzeichen 1007-34 Straßenschäden |
+| `gisak_verkehrszeichen_zz_1007_35.svg` | Zusatzzeichen 1007-35 Verschmutzte Fahrbahn |
+| `gisak_verkehrszeichen_zz_1007_38.svg` | Zusatzzeichen 1007-38 Baustellenverkehr |
+| `gisak_verkehrszeichen_zz_1007_50.svg` | Zusatzzeichen 1007-50 Unfall |
+| `gisak_verkehrszeichen_zz_1007_51.svg` | Zusatzzeichen 1007-51 Hochwasser |
+| `gisak_verkehrszeichen_zz_1008_30.svg` | Zusatzzeichen 1008-30 Vorfahrt geändert |
+| `gisak_verkehrszeichen_zz_1008_31.svg` | Zusatzzeichen 1008-31 Verkehrsführung geändert |
+| `gisak_verkehrszeichen_zz_1010_10.svg` | Zusatzzeichen 1010-10 Kinder dürfen auf der Fahrbahn und dem Seitenstreifen spielen |
+| `gisak_verkehrszeichen_zz_1010_50.svg` | Zusatzzeichen 1010-50 Kraftwagen und sonstige mehrspurige Kraftfahrzeuge |
+| `gisak_verkehrszeichen_zz_1010_51.svg` | Zusatzzeichen 1010-51 Kraftfahrzeuge über 3,5 t |
+| `gisak_verkehrszeichen_zz_1010_52.svg` | Zusatzzeichen 1010-52 Radverkehr |
+| `gisak_verkehrszeichen_zz_1010_53.svg` | Zusatzzeichen 1010-53 Fußgänger |
+| `gisak_verkehrszeichen_zz_1010_54.svg` | Zusatzzeichen 1010-54 Reiter |
+| `gisak_verkehrszeichen_zz_1010_55.svg` | Zusatzzeichen 1010-55 Viehtrieb |
+| `gisak_verkehrszeichen_zz_1010_56.svg` | Zusatzzeichen 1010-56 Straßenbahn |
+| `gisak_verkehrszeichen_zz_1010_57.svg` | Zusatzzeichen 1010-57 Kraftomnibus |
+| `gisak_verkehrszeichen_zz_1010_58.svg` | Zusatzzeichen 1010-58 Personenkraftwagen |
+| `gisak_verkehrszeichen_zz_1010_59.svg` | Zusatzzeichen 1010-59 Personenkraftwagen mit Anhänger |
+| `gisak_verkehrszeichen_zz_1010_60.svg` | Zusatzzeichen 1010-60 Lastkraftwagen mit Anhänger |
+| `gisak_verkehrszeichen_zz_1010_61.svg` | Zusatzzeichen 1010-61 Kraftfahrzeuge und Züge bis 25 km/h |
+| `gisak_verkehrszeichen_zz_1010_62.svg` | Zusatzzeichen 1010-62 Krafträder |
+| `gisak_verkehrszeichen_zz_1010_63.svg` | Zusatzzeichen 1010-63 Mofas |
+| `gisak_verkehrszeichen_zz_1010_67.svg` | Zusatzzeichen 1010-67 Wohnmobile |
+| `gisak_verkehrszeichen_zz_1010_68.svg` | Zusatzzeichen 1010-68 Elektrokleinstfahrzeuge |
+| `gisak_verkehrszeichen_zz_1010_69.svg` | Zusatzzeichen 1010-69 Lastenfahrrad |
+| `gisak_verkehrszeichen_zz_1010_65.svg` | Zusatzzeichen 1010-65 E-Bikes |
+| `gisak_verkehrszeichen_zz_1010_66.svg` | Zusatzzeichen 1010-66 Elektrisch betriebene Fahrzeuge |
+| `gisak_verkehrszeichen_zz_1010_70.svg` | Zusatzzeichen 1010-70 Carsharing |
+| `gisak_verkehrszeichen_zz_1012_30.svg` | Zusatzzeichen 1012-30 Ladezone |
+| `gisak_verkehrszeichen_zz_1012_31.svg` | Zusatzzeichen 1012-31 Ende |
+| `gisak_verkehrszeichen_zz_1012_32.svg` | Zusatzzeichen 1012-32 Radfahrer absteigen |
+| `gisak_verkehrszeichen_zz_1012_34.svg` | Zusatzzeichen 1012-34 Grüne Welle bei 50 km/h |
+| `gisak_verkehrszeichen_zz_1012_35.svg` | Zusatzzeichen 1012-35 bei Rot hier halten |
+| `gisak_verkehrszeichen_zz_1012_36.svg` | Zusatzzeichen 1012-36 Lärmschutz |
+| `gisak_verkehrszeichen_zz_1012_50.svg` | Zusatzzeichen 1012-50 Schule |
+| `gisak_verkehrszeichen_zz_1012_51.svg` | Zusatzzeichen 1012-51 Kindergarten |
+| `gisak_verkehrszeichen_zz_1012_52.svg` | Zusatzzeichen 1012-52 Altenheim |
+| `gisak_verkehrszeichen_zz_1012_53.svg` | Zusatzzeichen 1012-53 Krankenhaus |
+| `gisak_verkehrszeichen_zz_1020_12.svg` | Zusatzzeichen 1020-12 Radverkehr und Anlieger frei |
+| `gisak_verkehrszeichen_zz_1020_30.svg` | Zusatzzeichen 1020-30 Anlieger frei |
+| `gisak_verkehrszeichen_zz_1020_32.svg` | Zusatzzeichen 1020-32 Bewohner mit Parkausweis frei |
+| `gisak_verkehrszeichen_zz_1022_10.svg` | Zusatzzeichen 1022-10 Radverkehr frei |
+| `gisak_verkehrszeichen_zz_1022_11.svg` | Zusatzzeichen 1022-11 Mofas frei |
+| `gisak_verkehrszeichen_zz_1022_12.svg` | Zusatzzeichen 1022-12 Krafträder frei |
+| `gisak_verkehrszeichen_zz_1024_10.svg` | Zusatzzeichen 1024-10 Personenkraftwagen frei |
+| `gisak_verkehrszeichen_zz_1024_12.svg` | Zusatzzeichen 1024-12 Kraftfahrzeuge über 3,5 t frei |
+| `gisak_verkehrszeichen_zz_1024_14.svg` | Zusatzzeichen 1024-14 Kraftomnibus frei |
+| `gisak_verkehrszeichen_zz_1024_16.svg` | Zusatzzeichen 1024-16 Straßenbahn frei |
+| `gisak_verkehrszeichen_zz_1024_17.svg` | Zusatzzeichen 1024-17 Kraftfahrzeuge und Züge bis 25 km/h frei |
+| `gisak_verkehrszeichen_zz_1026_30.svg` | Zusatzzeichen 1026-30 Taxi frei |
+| `gisak_verkehrszeichen_zz_1026_32.svg` | Zusatzzeichen 1026-32 Linienverkehr frei |
+| `gisak_verkehrszeichen_zz_1026_33.svg` | Zusatzzeichen 1026-33 Einsatzfahrzeuge frei |
+| `gisak_verkehrszeichen_zz_1026_34.svg` | Zusatzzeichen 1026-34 Krankenfahrzeuge frei |
+| `gisak_verkehrszeichen_zz_1026_35.svg` | Zusatzzeichen 1026-35 Lieferverkehr frei |
+| `gisak_verkehrszeichen_zz_1026_36.svg` | Zusatzzeichen 1026-36 Landwirtschaftlicher Verkehr frei |
+| `gisak_verkehrszeichen_zz_1026_37.svg` | Zusatzzeichen 1026-37 Forstwirtschaftlicher Verkehr frei |
+| `gisak_verkehrszeichen_zz_1026_38.svg` | Zusatzzeichen 1026-38 Land- und forstwirtschaftlicher Verkehr frei |
+| `gisak_verkehrszeichen_zz_1026_39.svg` | Zusatzzeichen 1026-39 Betriebs- und Versorgungsdienst frei |
+| `gisak_verkehrszeichen_zz_1026_61.svg` | Zusatzzeichen 1026-61 Elektrofahrzeuge frei |
+| `gisak_verkehrszeichen_zz_1028_30.svg` | Zusatzzeichen 1028-30 Baustellenfahrzeuge frei |
+| `gisak_verkehrszeichen_zz_1028_32.svg` | Zusatzzeichen 1028-32 Anlieger bis Baustelle frei |
+| `gisak_verkehrszeichen_zz_1040_30.svg` | Zusatzzeichen 1040-30 Zeitliche Beschränkung (Beispiel 16-18 h) |
+| `gisak_verkehrszeichen_zz_1040_32.svg` | Zusatzzeichen 1040-32 Parkscheibe 2 Stunden |
+| `gisak_verkehrszeichen_zz_1042_30.svg` | Zusatzzeichen 1042-30 werktags |
+| `gisak_verkehrszeichen_zz_1042_33.svg` | Zusatzzeichen 1042-33 Zeitliche Beschränkung an Wochentagen (Beispiel Mo-Fr 16-18 h) |
+| `gisak_verkehrszeichen_zz_1042_51.svg` | Zusatzzeichen 1042-51 Sa und So |
+| `gisak_verkehrszeichen_zz_1044_10.svg` | Zusatzzeichen 1044-10 Nur Schwerbehinderte mit außergewöhnlicher Gehbehinderung und Blinde |
+| `gisak_verkehrszeichen_zz_1044_30.svg` | Zusatzzeichen 1044-30 Bewohner mit Parkausweis |
+| `gisak_verkehrszeichen_zz_1050_30.svg` | Zusatzzeichen 1050-30 Taxi |
+| `gisak_verkehrszeichen_zz_1050_33.svg` | Zusatzzeichen 1050-33 Elektrofahrzeuge |
+| `gisak_verkehrszeichen_zz_1052_30.svg` | Zusatzzeichen 1052-30 Fahrzeuge mit gefährlichen Gütern |
+| `gisak_verkehrszeichen_zz_1052_31.svg` | Zusatzzeichen 1052-31 Fahrzeuge mit wassergefährdender Ladung |
+| `gisak_verkehrszeichen_zz_1053_30.svg` | Zusatzzeichen 1053-30 Parken in gekennzeichneten Flächen erlaubt |
+| `gisak_verkehrszeichen_zz_1053_31.svg` | Zusatzzeichen 1053-31 mit Parkschein |
+| `gisak_verkehrszeichen_zz_1053_32.svg` | Zusatzzeichen 1053-32 gebührenpflichtig |
+| `gisak_verkehrszeichen_zz_1053_33.svg` | Zusatzzeichen 1053-33 Massenangabe (Beispiel 7,5 t) |
+| `gisak_verkehrszeichen_zz_1053_34.svg` | Zusatzzeichen 1053-34 auf dem Seitenstreifen |
+| `gisak_verkehrszeichen_zz_1053_35.svg` | Zusatzzeichen 1053-35 bei Nässe |
+| `gisak_verkehrszeichen_zz_1053_36.svg` | Zusatzzeichen 1053-36 Durchgangsverkehr |
+| `gisak_verkehrszeichen_hs_hydrant.svg` | Hinweisschild Hydrant |
+| `gisak_verkehrszeichen_hs_wasser.svg` | Hinweisschild Wasserleitung, Schieber |
+| `gisak_verkehrszeichen_hs_gas.svg` | Hinweisschild Gasleitung, Schieber |
+| `gisak_verkehrszeichen_hs_abwasser.svg` | Hinweisschild Abwasserleitung |
+| `gisak_verkehrszeichen_hs_standort.svg` | Schilderstandort, Pfosten mit Schild |
+| `gisak_verkehrszeichen_hs_standort_mehrfach.svg` | Schilderstandort, Pfosten mit mehreren Schildern |
+
+### Verkehrszeichen: Linien und Flächen (40 Symbole)
+
+| Symbol in QGIS | Art |
+|---|---|
+| Verkehrszeichen: Zeichen 295 Fahrstreifenbegrenzung, durchgezogen | Linie |
+| Verkehrszeichen: Zeichen 295 Fahrstreifenbegrenzung, Doppellinie | Linie |
+| Verkehrszeichen: Zeichen 295 Fahrbahnbegrenzung, Breitstrich | Linie |
+| Verkehrszeichen: Zeichen 296 Einseitige Fahrstreifenbegrenzung | Linie |
+| Verkehrszeichen: Zeichen 340 Leitlinie | Linie |
+| Verkehrszeichen: Zeichen 340 Warnlinie | Linie |
+| Verkehrszeichen: Zeichen 340 Leitlinie, Breitstrich (Radfahrstreifen, Ein- und Ausfädelung) | Linie |
+| Verkehrszeichen: Zeichen 294 Haltlinie | Linie |
+| Verkehrszeichen: Zeichen 341 Wartelinie | Linie |
+| Verkehrszeichen: Zeichen 342 Haifischzähne | Linie |
+| Verkehrszeichen: Zeichen 299 Grenzmarkierung für Halt- oder Parkverbote | Linie |
+| Verkehrszeichen: Vorübergehende Markierung, durchgezogen (gelb) | Linie |
+| Verkehrszeichen: Vorübergehende Markierung, unterbrochen (gelb) | Linie |
+| Verkehrszeichen: Absperrschranke, rot-weiß | Linie |
+| Verkehrszeichen: Absperrung mit Leitbaken | Linie |
+| Verkehrszeichen: Absperrung mit Leitkegeln | Linie |
+| Verkehrszeichen: Leitpfosten | Linie |
+| Verkehrszeichen: Strecke mit Haltverbot | Linie |
+| Verkehrszeichen: Strecke mit eingeschränktem Haltverbot | Linie |
+| Verkehrszeichen: Strecke mit Parken | Linie |
+| Verkehrszeichen: Strecke mit Tempo 30 | Linie |
+| Verkehrszeichen: Strecke mit Tempo 50 | Linie |
+| Verkehrszeichen: Strecke mit Tempo 70 | Linie |
+| Verkehrszeichen: Strecke mit Überholverbot | Linie |
+| Verkehrszeichen: Einbahnstraße mit Zeichen 220 | Linie |
+| Verkehrszeichen: Umleitungsstrecke mit Zeichen 454 | Linie |
+| Verkehrszeichen: Zeichen 293 Fußgängerüberweg | Fläche |
+| Verkehrszeichen: Zeichen 298 Sperrfläche | Fläche |
+| Verkehrszeichen: Fahrbahn, Asphalt | Fläche |
+| Verkehrszeichen: Parkstand, markiert | Fläche |
+| Verkehrszeichen: Parkstand für Schwerbehinderte | Fläche |
+| Verkehrszeichen: Ladebereich, Ladezone | Fläche |
+| Verkehrszeichen: Bushaltestelle, Haltestellenbereich | Fläche |
+| Verkehrszeichen: Taxenstand | Fläche |
+| Verkehrszeichen: Radfahrstreifen, rot eingefärbt | Fläche |
+| Verkehrszeichen: Arbeitsstelle, abgesperrt | Fläche |
+| Verkehrszeichen: Haltverbotsbereich | Fläche |
+| Verkehrszeichen: Bereich mit eingeschränktem Haltverbot | Fläche |
+| Verkehrszeichen: Umweltzone | Fläche |
+| Verkehrszeichen: Fahrradzone | Fläche |
+
 ## Radverkehr und Mobilität (`gisak_radverkehr`, 59 Symbole)
 
 | Datei | Bedeutung |

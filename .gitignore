@@ -9,3 +9,4 @@ CLAUDE.md
 
 # Gebautes Plugin-ZIP (tools/mkplugin.py)
 dist/
+.werkzeug/
