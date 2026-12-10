@@ -183,7 +183,8 @@ PIKTO = [
     pk("packstation", "Packstation", "A:paketstation"), pk("sitzbank", "Sitzbank", "A:sitzbank"),
     pk("recycling", "Recycling / Wertstoffcontainer", "A:altglascontainer"), pk("abfalleimer", "Abfalleimer", "A:abfalleimer"),
     # Energie, Technik und Naturraum
-    pk("windenergieanlage", "Windenergieanlage", "A:topo_windrad"), pk("kraftwerk", "Kraftwerk", "E:kraftwerk", B_TECHNIK),
+    pk("windenergieanlage", "Windenergieanlage", "A:topo_windrad"),
+    pk("windenergieanlage2", "Windenergieanlage mit Turm", "A:topo_windrad2"), pk("kraftwerk", "Kraftwerk", "E:kraftwerk", B_TECHNIK),
     pk("umspannwerk", "Umspannwerk", "E:umspannwerk", B_TECHNIK), pk("funkmast", "Funkmast / Fernmeldeturm", "A:funkmast", B_TECHNIK),
     pk("wasserturm", "Wasserturm", "W:wasserturm", B_TECHNIK), pk("leuchtturm", "Leuchtturm", "A:leuchtturm"),
     pk("schornstein", "Schornstein", "A:topo_schornstein", B_TECHNIK), pk("bergwerk", "Bergwerk / Schacht / Stollen", "A:bergwerk", B_TECHNIK),

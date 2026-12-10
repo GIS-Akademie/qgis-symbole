@@ -49,8 +49,26 @@ def rhead(a):  # Pfeilspitze auf dem Rahmenkreis, im Uhrzeigersinn
 
 ROT = rotor(50, 50, 35)
 
+WEA = wea()
+KLEIN = wea(50, 40, 20, 80, 3.2) + [L(50, 56, 33, 80, 3.5), L(50, 56, 67, 80, 3.5), L(29, 80, 71, 80, 4.5)]
+
 S = [
-    # ---- Windenergie ----
+    # ---- Windenergie: Anlage mit Turm (seit Dezember 2026) ----
+    ("wea2_bestand", "Windenergieanlage mit Turm, Bestand", *WIND, kr(*WEA)),
+    ("wea2_geplant", "Windenergieanlage mit Turm, geplant", *WIND, kr(*WEA, dash="10 8")),
+    ("wea2_beantragt", "Windenergieanlage mit Turm, beantragt", *WIND, kr(*WEA, dash="0.1 9")),
+    ("wea2_genehmigt", "Windenergieanlage mit Turm, genehmigt", *WIND,
+     [C(50, 50, 45, "F", "S", 3.5), C(50, 50, 37, "N", "S", 3.5)] + fit(WEA, 50, 51, 0.8)),
+    ("wea2_im_bau", "Windenergieanlage mit Turm, im Bau", *WIND,
+     [C(50, 50, 44, "F", "N", 0), chord(50, 50, 44, 128, 232), C(50, 50, 44, "N", "S", 5)] + fit(WEA, 50, 44, 0.82)),
+    ("wea2_rueckbau", "Windenergieanlage mit Turm, Rückbau", *WIND,
+     kr(*WEA, L(19, 19, 81, 81, 10, "F", "butt"), L(19, 81, 81, 19, 10, "F", "butt"),
+        L(19, 19, 81, 81, 5, cap="butt"), L(19, 81, 81, 19, 5, cap="butt"))),
+    ("wea2_repowering", "Windenergieanlage mit Turm, Repowering", *WIND,
+     [C(50, 50, 44, "F", "N", 0), arc(50, 50, 44, 20, 150, 5, cap="butt"), arc(50, 50, 44, 200, 330, 5, cap="butt"),
+      rhead(150), rhead(330)] + fit(WEA, 50, 51, 0.76)),
+    ("kleinwindanlage2", "Kleinwindanlage mit abgespanntem Mast", *WIND, kr(*KLEIN)),
+    # ---- Windenergie: Rotor (aeltere Zeichnung) ----
     ("wea_bestand", "Windenergieanlage, Bestand", *WIND, kr(*ROT)),
     ("wea_geplant", "Windenergieanlage, geplant", *WIND, kr(*ROT, dash="10 8")),
     ("wea_beantragt", "Windenergieanlage, beantragt", *WIND, kr(*ROT, dash="0.1 9")),
@@ -110,6 +128,8 @@ S = [
     # ---- Planung und Immissionen ----
     ("vorranggebiet", "Vorrang- oder Eignungsgebiet", *NEU, krt("VRG", 20, 62)),
     ("ausschlussflaeche", "Ausschlussfläche / Tabuzone", *NEU, kr(*rotor(50, 50, 30), L(19, 81, 81, 19, 6, cap="butt"))),
+    ("ausschlussflaeche2", "Ausschlussfläche / Tabuzone, Anlage mit Turm", *NEU,
+     kr(*fit(WEA, 50, 50, 0.84), L(19, 81, 81, 19, 11, "F", "butt"), L(19, 81, 81, 19, 6, cap="butt"))),
     ("immissionsort_schall", "Immissionsort Schall", *NEU,
      kr(*fit(house(), 36, 54, 0.46), arc(40, 54, 26, 55, 125, 4.5), arc(40, 54, 38, 60, 120, 4.5))),
     ("immissionsort_schatten", "Immissionsort Schattenwurf", *NEU,

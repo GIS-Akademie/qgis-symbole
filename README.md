@@ -1,6 +1,6 @@
 # GIS-Akademie Symbolbibliothek für QGIS
 
-1953 Punktsymbole (SVG) sowie 1050 Linien- und Flächensymbole in 27 Sammlungen, aufgebaut als Repository
+1966 Punktsymbole (SVG) sowie 1050 Linien- und Flächensymbole in 27 Sammlungen, aufgebaut als Repository
 für das QGIS-Plugin **Resource Sharing**. Alle Symbole hat die GIS-Akademie selbst gezeichnet; sie stehen
 unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 
@@ -8,7 +8,7 @@ unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 |---|---|---|---|---|---|
 | PlanZV | `gisak_planzv` | 106 | 18 | 30 | Planzeichen für Bauleitpläne in Anlehnung an die Anlage zur PlanZV |
 | Strom | `gisak_strom` | 51 | 14 | 7 | Stationen, Masten, Kabelgarnituren, Schaltzeichen, Leitungen nach Spannungsebene |
-| Erneuerbare Energien | `gisak_eeg` | 43 | 10 | 14 | Wind- und Solarparkplanung, Bioenergie, Wasserkraft, Wärme, Netzanschluss |
+| Erneuerbare Energien | `gisak_eeg` | 52 | 10 | 14 | Wind- und Solarparkplanung, Bioenergie, Wasserkraft, Wärme, Netzanschluss |
 | Naturschutz | `gisak_naturschutz` | 58 | 9 | 19 | Schutzgebiete, Arten und Fundpunkte, Kompensation, Erfassung |
 | Landschaftsplanung | `gisak_landschaftsplanung` | 50 | 9 | 18 | Gehölze, Biotop- und Nutzungstypen, Maßnahmen, Landschaftsbild |
 | Grünflächen und Friedhof | `gisak_gruenflaechen` | 80 | 16 | 39 | Baumkataster (Vitalität, Zustand, Baumpflege), Ausstattung, Spiel- und Sportgeräte, Grabarten und Friedhofseinrichtungen, Pflege und Kontrolle, Flächeninhalte, Pflegeklassen, Grabfelder |
@@ -17,13 +17,13 @@ unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 | Radverkehr und Mobilität | `gisak_radverkehr` | 59 | 29 | 18 | Abstell- und Serviceanlagen, Sharing, Mobilstation, Zählung, Mängel, Knoten und Wegweisung, Maßnahmen, Führungsformen des Radverkehrs, Radnetz |
 | Wasserwirtschaft | `gisak_wasser` | 101 | 50 | 38 | Messstellen, Anlagen, Armaturen, Kanalnetz, Gewässerbauwerke, Gebiete, Starkregengefahren, Gewässerökologie (Zustand, Strukturgüte, Durchgängigkeit, Maßnahmen) |
 | Vermessung | `gisak_vermessung` | 43 | 16 | 11 | Grenz- und Festpunkte, Planzeichen, Grenzen, Gebäude, Topografie im Lageplan |
-| Raumordnung und Regionalplanung | `gisak_raumordnung` | 40 | 14 | 27 | Zentrale Orte, Standorte, Infrastruktur, Vorrang- und Vorbehaltsgebiete |
+| Raumordnung und Regionalplanung | `gisak_raumordnung` | 41 | 14 | 27 | Zentrale Orte, Standorte, Infrastruktur, Vorrang- und Vorbehaltsgebiete |
 | Realnutzung | `gisak_realnutzung` | 15 | 7 | 73 | Tatsächliche Nutzung nach AdV-Nutzungsartenkatalog: Siedlung, Verkehr, Vegetation, Gewässer; Vegetationszeichen |
-| Topografie | `gisak_topografie` | 125 | 73 | 83 | Standarddarstellung für ALKIS-, ATKIS- und OSM-Daten: Piktogramme im hellen Kreis, Straßen, Wege, Bahn, Gewässer, Grenzen, Gebäude nach Funktion, Vegetation, Siedlung, Bauwerke |
+| Topografie | `gisak_topografie` | 126 | 73 | 83 | Standarddarstellung für ALKIS-, ATKIS- und OSM-Daten: Piktogramme im hellen Kreis, Straßen, Wege, Bahn, Gewässer, Grenzen, Gebäude nach Funktion, Vegetation, Siedlung, Bauwerke |
 | Gas, Fernwärme, Telekommunikation | `gisak_leitungen` | 43 | 14 | 11 | Stationen, Armaturen und Netzelemente der drei Sparten, Leitungen nach Druckstufe und Art |
 | Wärmeplanung | `gisak_waermeplanung` | 42 | 16 | 45 | Erzeugungsanlagen, Wärmequellen und Potenziale, Speicher, Großverbraucher, dezentrale Wärmeerzeuger, Netze, Wärmedichten, Wärmeversorgungsgebiete und Eignungsstufen nach Wärmeplanungsgesetz |
 | Boden, Altlasten und Geologie | `gisak_boden` | 65 | 15 | 29 | Aufschlüsse und Bohrungsarten, Altlasten, Bodenschutz, Rohstoffe, Streichen und Fallen, Boden- und Gesteinsarten als Signatur |
-| Lärm und Immissionen | `gisak_laerm` | 38 | 11 | 13 | Immissionsorte, Quellen, Schutzmaßnahmen, Pegelklassen der Lärmkartierung |
+| Lärm und Immissionen | `gisak_laerm` | 39 | 11 | 13 | Immissionsorte, Quellen, Schutzmaßnahmen, Pegelklassen der Lärmkartierung |
 | Stadtklima | `gisak_stadtklima` | 40 | 12 | 31 | Messstellen, Wärme- und Luftbelastung, Kaltluft- und Frischluftgebiete, Maßnahmen der Klimaanpassung, Strömungspfeile, Klimatope |
 | Forst | `gisak_forst` | 45 | 11 | 14 | Baumarten und Bestand, Betrieb, Jagd, Waldfunktionen, Altersklassen |
 | Landwirtschaft | `gisak_landwirtschaft` | 45 | 11 | 14 | Betrieb und Ställe, Kulturen, Technik und Wasser, Schutz- und Förderkulissen |
@@ -32,7 +32,7 @@ unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 | Brand- und Katastrophenschutz | `gisak_brandschutz` | 42 | 10 | 10 | Feuerwehr und Löschwasser, Rettung, Katastrophenschutz, Gefahrenstellen |
 | Nordpfeile | `gisak_nordpfeile` | 34 | – | – | Schlichte Nordpfeile für Karten und Drucklayouts |
 | Kartengestaltung | `gisak_layout` | 61 | 9 | 10 | Nummern 1–20 und Buchstaben A–L als Marker, Hinweiszeichen, Pfeile, Rahmen und Ausschnitte |
-| Allgemein | `gisak_allgemein` | 150 | 6 | 7 | Öffentliche Einrichtungen, Rettung, Kultur, topografische Einzelzeichen, runde Punktmarker, freie Formen und Standortnadeln, Projektgrenzen |
+| Allgemein | `gisak_allgemein` | 151 | 6 | 7 | Öffentliche Einrichtungen, Rettung, Kultur, topografische Einzelzeichen, runde Punktmarker, freie Formen und Standortnadeln, Projektgrenzen |
 
 Die vollständige Liste aller Symbole mit Bedeutung steht in [KATALOG.md](KATALOG.md).
 Jede Sammlung enthält unter `preview/` eine Übersicht der Punktsymbole (`preview.png`) und der Linien- und

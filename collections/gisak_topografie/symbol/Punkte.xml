@@ -1891,6 +1891,24 @@
         <prop k="vertical_anchor_point" v="1"/>
       </layer>
     </symbol>
+    <symbol type="marker" name="Topografie: Windenergieanlage mit Turm" alpha="1" clip_to_extent="1" force_rhr="0">
+      <layer class="SvgMarker" enabled="1" locked="0" pass="0">
+        <prop k="name" v="gisak_topografie_pk_windenergieanlage2.svg"/>
+        <prop k="size" v="5"/>
+        <prop k="size_unit" v="MM"/>
+        <prop k="scale_method" v="diameter"/>
+        <prop k="fixedAspectRatio" v="0"/>
+        <prop k="color" v="255,255,255,255"/>
+        <prop k="outline_color" v="0,0,0,255"/>
+        <prop k="outline_width" v="0"/>
+        <prop k="outline_width_unit" v="MM"/>
+        <prop k="angle" v="0"/>
+        <prop k="offset" v="0,0"/>
+        <prop k="offset_unit" v="MM"/>
+        <prop k="horizontal_anchor_point" v="1"/>
+        <prop k="vertical_anchor_point" v="1"/>
+      </layer>
+    </symbol>
     <symbol type="marker" name="Topografie: Kraftwerk" alpha="1" clip_to_extent="1" force_rhr="0">
       <layer class="SvgMarker" enabled="1" locked="0" pass="0">
         <prop k="name" v="gisak_topografie_pk_kraftwerk.svg"/>

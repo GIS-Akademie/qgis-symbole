@@ -104,6 +104,7 @@ S = [
     ("quelle_freizeit", "Freizeitanlage / Veranstaltung", *LV, qu(*fit(NOTEN, 48, 54, 0.95))),
     ("quelle_baustelle", "Baustelle", *LV, qu(*fit(CONE, 50, 51, 1.0))),
     ("quelle_wea", "Windenergieanlage", *LV, qu(L(50, 42, 50, 86, 5.5), *rotor(50, 42, 29))),
+    ("quelle_wea2", "Windenergieanlage mit Turm", *LV, qu(*wea(50, 43, 32, 86, 7.5))),
     ("quelle_schornstein", "Schornstein / Emissionsquelle", *LV,
      qu(PG([(34, 86), (40, 42), (56, 42), (62, 86)], "S"), cloud([(50, 28, 8), (63, 22, 11), (77, 28, 8)], "F", "S", 4.5))),
     ("quelle_tierhaltung", "Tierhaltung / Geruchsquelle", *LV, qu(*fit(PIG, 50, 48, 0.92))),

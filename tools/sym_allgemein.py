@@ -317,6 +317,7 @@ S = [
      [PG([(34, 92), (66, 92), (59, 36), (41, 36)], "S"), P("M50,28 C36,20 64,16 52,5", "N", "S", 6)]),
     ("topo_windrad", "Topografie: Windrad / Windenergieanlage", *AG,
      [L(50, 92, 50, 40, 6, cap="butt"), sl(38, 92, 62, 92, 5), *rotor(50, 40, 36)]),
+    ("topo_windrad2", "Topografie: Windenergieanlage mit Turm", *AG, wea(50, 42, 38, 94, 8.5)),
     ("topo_windmuehle", "Topografie: Windmühle", *AG,
      [PG([(37, 92), (63, 92), (57, 50), (43, 50)], "S"), sl(20, 12, 80, 72, 5.5), sl(80, 12, 20, 72, 5.5),
       C(50, 42, 7, "S", "N", 0)]),

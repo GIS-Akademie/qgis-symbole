@@ -201,6 +201,18 @@ def rotor(cx, cy, r, f="S", hub=True, a0=0):
     return out
 
 
+def wea(cx=50, hub=42, r=31, fuss=84, t1=7.5, f="S", bg="F"):
+    """Windenergieanlage in Ansicht (seit 10.12.2026, statt des Rotors allein, der im Kreis wie ein Stern wirkt):
+    konischer Turm, drei geschwungene Fluegel (einer senkrecht, keiner ueberdeckt den Turm), Nabe mit hellem Ring."""
+    d = (f"M{n(.03 * r)},{n(-.25 * r)} Q{n(-.26 * r)},{n(-.5 * r)} {n(-.02 * r)},{n(-r)} L{n(.03 * r)},{n(-r)} "
+         f"Q{n(.13 * r)},{n(-.6 * r)} {n(.1 * r)},{n(-.3 * r)} Z")
+    out = [PG([(cx - 1.6, hub), (cx + 1.6, hub), (cx + t1, fuss), (cx - t1, fuss)], f, f, 1.5),
+           C(cx, hub, 0.25 * r, bg, "N", 0)]
+    out += [P(d, f, f, 1.5, tr=f"translate({n(cx)},{n(hub)}) rotate({a})") for a in (0, 120, 240)]
+    out.append(C(cx, hub, 0.15 * r, f, "N", 0))
+    return out
+
+
 def wave(x0, y, w, amp, k=3, sw=5, s="S"):
     seg = w / (2 * k)
     d = f"M{n(x0)},{n(y)} q{n(seg / 2)},{n(-amp)} {n(seg)},0" + f" t{n(seg)},0" * (2 * k - 1)

@@ -128,6 +128,7 @@ S = [
         C(61, 50, 17, "N", "S", 5))),
     ("kraftwerk", "Kraftwerk", *SW, kr(*lightning(50, 50, 1.15))),
     ("windenergie", "Standort Windenergie", *SW, kr(L(50, 44, 50, 84, 5.5), *rotor(50, 42, 27))),
+    ("windenergie2", "Standort Windenergie, Anlage mit Turm", *SW, kr(*wea())),
     ("solarenergie", "Standort Solarenergie", *SW,
      kr(PG([(31, 32), (83, 32), (69, 66), (17, 66)], "F", "S", 4.5), L(57, 32, 43, 66, 3.5, cap="butt"),
         L(24, 49, 76, 49, 3.5, cap="butt"), L(50, 66, 50, 80, 5), L(36, 81, 64, 81, 5))),

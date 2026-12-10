@@ -166,7 +166,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | PlanZV: Räumlicher Geltungsbereich | Fläche |
 | PlanZV: Räumlicher Geltungsbereich, farbig | Fläche |
 
-## Raumordnung und Regionalplanung (`gisak_raumordnung`, 40 Symbole)
+## Raumordnung und Regionalplanung (`gisak_raumordnung`, 41 Symbole)
 
 | Datei | Bedeutung |
 |---|---|
@@ -197,6 +197,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | `gisak_raumordnung_umspannwerk.svg` | Umspannwerk |
 | `gisak_raumordnung_kraftwerk.svg` | Kraftwerk |
 | `gisak_raumordnung_windenergie.svg` | Standort Windenergie |
+| `gisak_raumordnung_windenergie2.svg` | Standort Windenergie, Anlage mit Turm |
 | `gisak_raumordnung_solarenergie.svg` | Standort Solarenergie |
 | `gisak_raumordnung_wasserwerk.svg` | Wasserwerk |
 | `gisak_raumordnung_klaeranlage.svg` | Kläranlage |
@@ -362,7 +363,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | Realnutzung: 43000 Stehendes Gewässer, kräftig | Fläche |
 | Realnutzung: 44000 Meer, kräftig | Fläche |
 
-## Topografie (`gisak_topografie`, 125 Symbole)
+## Topografie (`gisak_topografie`, 126 Symbole)
 
 | Datei | Bedeutung |
 |---|---|
@@ -471,6 +472,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | `gisak_topografie_pk_recycling.svg` | Recycling / Wertstoffcontainer |
 | `gisak_topografie_pk_abfalleimer.svg` | Abfalleimer |
 | `gisak_topografie_pk_windenergieanlage.svg` | Windenergieanlage |
+| `gisak_topografie_pk_windenergieanlage2.svg` | Windenergieanlage mit Turm |
 | `gisak_topografie_pk_kraftwerk.svg` | Kraftwerk |
 | `gisak_topografie_pk_umspannwerk.svg` | Umspannwerk |
 | `gisak_topografie_pk_funkmast.svg` | Funkmast / Fernmeldeturm |
@@ -813,10 +815,18 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | Gas, Fernwärme, Telekommunikation: Betriebsgelände Fernwärme | Fläche |
 | Gas, Fernwärme, Telekommunikation: Betriebsgelände Telekommunikation | Fläche |
 
-## Erneuerbare Energien (`gisak_eeg`, 43 Symbole)
+## Erneuerbare Energien (`gisak_eeg`, 52 Symbole)
 
 | Datei | Bedeutung |
 |---|---|
+| `gisak_eeg_wea2_bestand.svg` | Windenergieanlage mit Turm, Bestand |
+| `gisak_eeg_wea2_geplant.svg` | Windenergieanlage mit Turm, geplant |
+| `gisak_eeg_wea2_beantragt.svg` | Windenergieanlage mit Turm, beantragt |
+| `gisak_eeg_wea2_genehmigt.svg` | Windenergieanlage mit Turm, genehmigt |
+| `gisak_eeg_wea2_im_bau.svg` | Windenergieanlage mit Turm, im Bau |
+| `gisak_eeg_wea2_rueckbau.svg` | Windenergieanlage mit Turm, Rückbau |
+| `gisak_eeg_wea2_repowering.svg` | Windenergieanlage mit Turm, Repowering |
+| `gisak_eeg_kleinwindanlage2.svg` | Kleinwindanlage mit abgespanntem Mast |
 | `gisak_eeg_wea_bestand.svg` | Windenergieanlage, Bestand |
 | `gisak_eeg_wea_geplant.svg` | Windenergieanlage, geplant |
 | `gisak_eeg_wea_beantragt.svg` | Windenergieanlage, beantragt |
@@ -854,6 +864,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | `gisak_eeg_einspeisepunkt.svg` | Einspeisepunkt |
 | `gisak_eeg_vorranggebiet.svg` | Vorrang- oder Eignungsgebiet |
 | `gisak_eeg_ausschlussflaeche.svg` | Ausschlussfläche / Tabuzone |
+| `gisak_eeg_ausschlussflaeche2.svg` | Ausschlussfläche / Tabuzone, Anlage mit Turm |
 | `gisak_eeg_immissionsort_schall.svg` | Immissionsort Schall |
 | `gisak_eeg_immissionsort_schatten.svg` | Immissionsort Schattenwurf |
 | `gisak_eeg_hindernisbefeuerung.svg` | Hindernisbefeuerung |
@@ -1321,7 +1332,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | Boden, Altlasten und Geologie: Gestein Gneis / kristalliner Schiefer | Fläche |
 | Boden, Altlasten und Geologie: Gestein Tonschiefer | Fläche |
 
-## Lärm und Immissionen (`gisak_laerm`, 38 Symbole)
+## Lärm und Immissionen (`gisak_laerm`, 39 Symbole)
 
 | Datei | Bedeutung |
 |---|---|
@@ -1344,6 +1355,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | `gisak_laerm_quelle_freizeit.svg` | Freizeitanlage / Veranstaltung |
 | `gisak_laerm_quelle_baustelle.svg` | Baustelle |
 | `gisak_laerm_quelle_wea.svg` | Windenergieanlage |
+| `gisak_laerm_quelle_wea2.svg` | Windenergieanlage mit Turm |
 | `gisak_laerm_quelle_schornstein.svg` | Schornstein / Emissionsquelle |
 | `gisak_laerm_quelle_tierhaltung.svg` | Tierhaltung / Geruchsquelle |
 | `gisak_laerm_quelle_lueftung.svg` | Lüftungsanlage / haustechnische Anlage |
@@ -3097,7 +3109,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | Kartengestaltung: Plangebiet | Fläche |
 | Kartengestaltung: Schraffur, neutral | Fläche |
 
-## Allgemein (`gisak_allgemein`, 150 Symbole)
+## Allgemein (`gisak_allgemein`, 151 Symbole)
 
 | Datei | Bedeutung |
 |---|---|
@@ -3200,6 +3212,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | `gisak_allgemein_topo_ruine.svg` | Topografie: Ruine |
 | `gisak_allgemein_topo_schornstein.svg` | Topografie: Schornstein |
 | `gisak_allgemein_topo_windrad.svg` | Topografie: Windrad / Windenergieanlage |
+| `gisak_allgemein_topo_windrad2.svg` | Topografie: Windenergieanlage mit Turm |
 | `gisak_allgemein_topo_windmuehle.svg` | Topografie: Windmühle |
 | `gisak_allgemein_topo_bergwerk.svg` | Topografie: Bergwerk, in Betrieb |
 | `gisak_allgemein_topo_bergwerk_stillgelegt.svg` | Topografie: Bergwerk, stillgelegt |
