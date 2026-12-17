@@ -34,7 +34,10 @@ unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 | Kartengestaltung | `gisak_layout` | 61 | 9 | 10 | Nummern 1–20 und Buchstaben A–L als Marker, Hinweiszeichen, Pfeile, Rahmen und Ausschnitte |
 | Allgemein | `gisak_allgemein` | 151 | 6 | 7 | Öffentliche Einrichtungen, Rettung, Kultur, topografische Einzelzeichen, runde Punktmarker, freie Formen und Standortnadeln, Projektgrenzen |
 
-Die vollständige Liste aller Symbole mit Bedeutung steht in [KATALOG.md](KATALOG.md).
+Alle Symbole mit Abbildung zeigt der bebilderte Katalog: als Webseite mit Suche unter
+<https://gis-akademie.github.io/qgis-symbole/> (Quelle `docs/index.html`, eine einzelne Datei, die auch offline funktioniert) und als PDF in
+[docs/GIS-Akademie_Symbolkatalog.pdf](docs/GIS-Akademie_Symbolkatalog.pdf). Die reine Textliste steht in
+[KATALOG.md](KATALOG.md).
 Jede Sammlung enthält unter `preview/` eine Übersicht der Punktsymbole (`preview.png`) und der Linien- und
 Flächensymbole (`linien_flaechen.png`).
 
@@ -221,6 +224,8 @@ collections/<ID>/symbol/          QGIS-Stildateien: Linien_und_Flaechen.xml und 
 collections/<ID>/preview/         Vorschaubilder für das Plugin
 collections/<ID>/LICENSE          Lizenz der Sammlung
 KATALOG.md                        Liste aller Symbole
+docs/index.html                   bebilderter Katalog als Webseite mit Suche (tools/mkkatalog.py)
+docs/GIS-Akademie_Symbolkatalog.pdf   derselbe Katalog als PDF (tools/mkkatalog.py --pdf)
 tools/                            Generator (Python), aus dem alle SVGs erzeugt werden
 tools/plugin/gisak_symbole/       Code des QGIS-Plugins „GIS-Akademie Symbole“
 tools/mkplugin.py                 baut aus collections/ und dem Plugin-Code das Plugin-ZIP (nach dist/)
