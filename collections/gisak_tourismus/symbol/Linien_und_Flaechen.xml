@@ -375,7 +375,7 @@
             <prop k="outline_width_unit" v="MM"/>
             <prop k="joinstyle" v="miter"/>
             <prop k="cap_style" v="round"/>
-            <prop k="angle" v="0"/>
+            <prop k="angle" v="180"/>
             <prop k="offset" v="0,0"/>
             <prop k="offset_unit" v="MM"/>
             <prop k="horizontal_anchor_point" v="1"/>

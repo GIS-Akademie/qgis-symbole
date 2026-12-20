@@ -123,7 +123,7 @@ LINIEN = [
     ("Böschung, Oberkante", [linie(K0, 0.25), marken(sv("topo_boeschung", 5), 3.2)]),
     ("Zaun", [linie(K0, 0.25), marken(mk("cross2", 1.2, K0, rw=0.25), 5)]),
     ("Mauer", [linie(K0, 1.0), linie("#FFFFFF", 0.5)]),
-    ("Hecke", [marken(mk("semi_circle", 2.0, None, K0, 0.25), 2.0)]),
+    ("Hecke", [marken(mk("semi_circle", 2.0, None, K0, 0.25, winkel=180), 2.0)]),
     ("Gleis", [linie(K0, 0.3), marken(mk("line", 1.6, K0, rw=0.3), 2.5)]),
     ("Leitung unterirdisch", [linie(K0, 0.3, [4, 1, 1, 1])]),
 ]

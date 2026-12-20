@@ -263,6 +263,8 @@ LINIEN = [
     ("Straßenbegrenzungslinie, farbig", [linie(GRUEN_L, 1.2, versatz=0.6), linie(K0, 0.35)]),
     ("Abgrenzung unterschiedlicher Nutzung", [linie(K0, 0.25), marken(mk("circle", 1.0, K0), 4)]),
     ("Grenze des räumlichen Geltungsbereichs", [linie(K0, 1.2, [7, 1.5])]),
+    # Band links der Linie: liegt bei im Uhrzeigersinn digitalisierter Grenze ausserhalb des Gebiets
+    ("Grenze des räumlichen Geltungsbereichs, Band links der Linie", [linie(K0, 1.2, [7, 1.5], versatz=-0.6)]),
     ("Bereich ohne Ein- und Ausfahrt", [linie(K0, 0.3), marken(sv("um_ohne_ein_ausfahrt", 4.5), 4.5)]),
     ("Hauptversorgungsleitung oberirdisch", [linie(K0, 0.3), marken(mk("diamond", 1.8, K0), 9)]),
     ("Hauptversorgungsleitung unterirdisch",
@@ -270,8 +272,8 @@ LINIEN = [
     ("Autobahn und autobahnähnliche Straße",
      [linie(OCKER, 3.0), linie(K0, 0.5, versatz=1.5), linie(K0, 0.5, versatz=-1.5), linie(K0, 0.2)]),
     ("Sonstige Hauptverkehrsstraße", [linie(OCKER, 2.4), linie(K0, 0.4, versatz=1.2), linie(K0, 0.4, versatz=-1.2)]),
-    ("Straßenbahn", [linie(K0, 0.3), marken(mk("line", 1.6, K0, rw=0.3, dy=-0.8), 5, 2.1),
-                     marken(mk("line", 1.6, K0, rw=0.3, dy=-0.8), 5, 2.9)]),
+    ("Straßenbahn", [linie(K0, 0.3), marken(mk("line", 1.6, K0, rw=0.3, dy=0.8), 5, 2.1),
+                     marken(mk("line", 1.6, K0, rw=0.3, dy=0.8), 5, 2.9)]),
     ("Seilbahn", [linie(K0, 0.3), marken(mk("circle", 1.8, "#FFFFFF", K0, 0.3), 12)]),
     ("Hauptwanderweg", [marken(mk("circle", 0.8, K0), 2.5)]),
     ("Geh-, Fahr- und Leitungsrecht bei schmalen Flächen",
@@ -315,4 +317,12 @@ FLAECHEN = [
     ("Fläche mit erheblich belasteten Böden", [linie(K0, 0.3), marken(sv("um_altlast", 5, dy=1.6), 5, ecken=2.6)]),
     ("Räumlicher Geltungsbereich", [linie(K0, 2.4, [7, 1.5], innen=True)]),
     ("Räumlicher Geltungsbereich, farbig", [band(GRAU_D, 1.3)]),
+    ("Räumlicher Geltungsbereich, Band außen", [linie(K0, 1.2, [7, 1.5], versatz=-0.6)]),
+    # Linienarten als Flaechenumriss, damit sie auch bei Polygon-Layern in der Symbolauswahl stehen; Farbband innen
+    ("Baulinie als Flächenumriss", [linie(K0, 0.35, [6, 1.2, 0.5, 1.2, 0.5, 1.2])]),
+    ("Baulinie als Flächenumriss, farbig", [linie(ROT, 1.2, versatz=0.6), linie(K0, 0.35, [6, 1.2, 0.5, 1.2, 0.5, 1.2])]),
+    ("Baugrenze als Flächenumriss", [linie(K0, 0.35, [6, 1.2, 0.5, 1.2])]),
+    ("Baugrenze als Flächenumriss, farbig", [linie(BLAU_L, 1.2, versatz=0.6), linie(K0, 0.35, [6, 1.2, 0.5, 1.2])]),
+    ("Straßenbegrenzungslinie als Flächenumriss", [linie(K0, 0.35)]),
+    ("Straßenbegrenzungslinie als Flächenumriss, farbig", [linie(GRUEN_L, 1.2, versatz=0.6), linie(K0, 0.35)]),
 ]

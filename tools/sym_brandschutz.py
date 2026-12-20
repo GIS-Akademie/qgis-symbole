@@ -166,7 +166,7 @@ LINIEN = [
     ("Schlauchleitung", [linie(R0, 0.4), marken(mk("circle", 1.4, "#FFFFFF", rand=R0, rw=0.3), 8)]),
     ("Absperrung", [linie(R0, 1.3), linie("#FFFFFF", 0.7, [2, 2])]),
     ("Brandwand, Brandabschnittsgrenze", [linie(R1, 1.4)]),
-    ("Deichverteidigungslinie", [linie(B0, 0.8), marken(mk("triangle", 1.8, B1, dy=-1.1), 4)]),
+    ("Deichverteidigungslinie", [linie(B0, 0.8), marken(mk("triangle", 1.8, B1, winkel=180, dy=-1.1), 4)]),
     ("Einsatzabschnittsgrenze", [linie(B1, 0.6, [6, 1.5, 1, 1.5])]),
 ]
 

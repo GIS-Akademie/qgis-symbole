@@ -113,7 +113,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | `gisak_planzv_um_altlast.svg` | Linienelement: Umgrenzung von Flächen mit erheblich belasteten Böden |
 | `gisak_planzv_um_ohne_ein_ausfahrt.svg` | Linienelement: Bereich ohne Ein- und Ausfahrt |
 
-### PlanZV: Linien und Flächen (48 Symbole)
+### PlanZV: Linien und Flächen (56 Symbole)
 
 | Symbol in QGIS | Art |
 |---|---|
@@ -125,6 +125,7 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | PlanZV: Straßenbegrenzungslinie, farbig | Linie |
 | PlanZV: Abgrenzung unterschiedlicher Nutzung | Linie |
 | PlanZV: Grenze des räumlichen Geltungsbereichs | Linie |
+| PlanZV: Grenze des räumlichen Geltungsbereichs, Band links der Linie | Linie |
 | PlanZV: Bereich ohne Ein- und Ausfahrt | Linie |
 | PlanZV: Hauptversorgungsleitung oberirdisch | Linie |
 | PlanZV: Hauptversorgungsleitung unterirdisch | Linie |
@@ -165,6 +166,13 @@ Punktsymbole liegen als SVG unter `collections/<Sammlung>/svg/`, Linien- und Fl�
 | PlanZV: Fläche mit erheblich belasteten Böden | Fläche |
 | PlanZV: Räumlicher Geltungsbereich | Fläche |
 | PlanZV: Räumlicher Geltungsbereich, farbig | Fläche |
+| PlanZV: Räumlicher Geltungsbereich, Band außen | Fläche |
+| PlanZV: Baulinie als Flächenumriss | Fläche |
+| PlanZV: Baulinie als Flächenumriss, farbig | Fläche |
+| PlanZV: Baugrenze als Flächenumriss | Fläche |
+| PlanZV: Baugrenze als Flächenumriss, farbig | Fläche |
+| PlanZV: Straßenbegrenzungslinie als Flächenumriss | Fläche |
+| PlanZV: Straßenbegrenzungslinie als Flächenumriss, farbig | Fläche |
 
 ## Raumordnung und Regionalplanung (`gisak_raumordnung`, 41 Symbole)
 

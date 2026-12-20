@@ -24,6 +24,7 @@ Formen fuer mk: circle, square, diamond, triangle, semi_circle, filled_arrowhead
 sowie line, cross, cross2, arrowhead (nur Strich in farbe, Strichstaerke rw).
 Markierungen stehen so, wie sie auf einer Linie von links nach rechts erscheinen. dy > 0 schiebt sie auf die
 rechte Seite der Linie; bei Flaechen ist das die Innenseite (die Stildatei erzwingt dafuer die Umlaufrichtung).
+Dasselbe gilt fuer linie(..., versatz=...) am Flaechenumriss: versatz > 0 = innen, versatz < 0 = aussen.
 
 Die Eigenschaften stehen als <prop k v> in der Stildatei: Nur in dieser Schreibweise ersetzt das Plugin
 Resource Sharing beim Installieren die SVG-Dateinamen durch den Pfad der installierten Sammlung.
@@ -286,7 +287,8 @@ def symbol_xml(typ, name, ebenen, cid, ind="    "):
                 _symbol("marker", sub, _marker_xml(p["marker"], i2 + "    ", cid), i2 + "  "))
         else:
             raise ValueError(f"unbekannte Ebene '{art}'")
-    rhr = 1 if typ == "fill" and any(a == "marken" for a, _ in ebenen) else 0
+    # Randzeichen und versetzte Linien brauchen eine feste Umlaufrichtung, damit rechts immer innen ist
+    rhr = 1 if typ == "fill" and any(a == "marken" or (a == "linie" and p["versatz"]) for a, p in ebenen) else 0
     return _symbol(typ, name, out, ind, rhr)
 
 

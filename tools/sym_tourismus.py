@@ -369,7 +369,7 @@ LINIEN = [
     ("Radweg", [linie(G0, 1.1), linie(WS, 0.35, [2, 1.5])]),
     ("Radfernweg", [linie(GD, 1.8), linie(G0, 1.2), linie(WS, 0.35, [2, 1.5])]),
     ("Mountainbike-Route", [linie(G0, 0.7), marken(mk("diamond", 1.8, GD), 6)]),
-    ("Reitweg", [linie(R0, 0.6), marken(mk("semi_circle", 1.8, R0), 6)]),
+    ("Reitweg", [linie(R0, 0.6), marken(mk("semi_circle", 1.8, R0, winkel=180), 6)]),
     ("Loipe", [linie(B0, 1.3), linie(WS, 0.5)]),
     ("Skipiste", [linie(BD, 1.8), linie(B0, 1.2)]),
     ("Lift, Seilbahn", [linie(BD, 0.4), marken(mk("line", 2.0, BD, rw=0.45), 5)]),

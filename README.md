@@ -1,12 +1,12 @@
 # GIS-Akademie Symbolbibliothek für QGIS
 
-1966 Punktsymbole (SVG) sowie 1050 Linien- und Flächensymbole in 27 Sammlungen, aufgebaut als Repository
+1966 Punktsymbole (SVG) sowie 1058 Linien- und Flächensymbole in 27 Sammlungen, aufgebaut als Repository
 für das QGIS-Plugin **Resource Sharing**. Alle Symbole hat die GIS-Akademie selbst gezeichnet; sie stehen
 unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 
 | Sammlung | ID | Punkte | Linien | Flächen | Inhalt |
 |---|---|---|---|---|---|
-| PlanZV | `gisak_planzv` | 106 | 18 | 30 | Planzeichen für Bauleitpläne in Anlehnung an die Anlage zur PlanZV |
+| PlanZV | `gisak_planzv` | 106 | 19 | 37 | Planzeichen für Bauleitpläne in Anlehnung an die Anlage zur PlanZV |
 | Strom | `gisak_strom` | 51 | 14 | 7 | Stationen, Masten, Kabelgarnituren, Schaltzeichen, Leitungen nach Spannungsebene |
 | Erneuerbare Energien | `gisak_eeg` | 52 | 10 | 14 | Wind- und Solarparkplanung, Bioenergie, Wasserkraft, Wärme, Netzanschluss |
 | Naturschutz | `gisak_naturschutz` | 58 | 9 | 19 | Schutzgebiete, Arten und Fundpunkte, Kompensation, Erfassung |
@@ -159,7 +159,9 @@ angelegt, die Symbole sind also für den Druckmaßstab gedacht.
 | Allgemein | Ortsteilgrenze, Projektgrenze, Route, Rettungsweg | Verwaltungs-, Untersuchungs- und Projektgebiet, Gefahren- und Hinweisfläche |
 
 **Innen und außen:** Bei Flächen mit Randzeichen (z. B. Umgrenzungen der PlanZV) stehen die Zeichen immer auf
-der Innenseite, unabhängig von der Digitalisierrichtung. Bei Linien mit einseitigen Zeichen oder Farbbändern
+der Innenseite, unabhängig von der Digitalisierrichtung. Dasselbe gilt für Flächen mit Farbband neben dem Umriss
+(Baulinie, Baugrenze und Straßenbegrenzungslinie als Flächenumriss: Band innen; räumlicher Geltungsbereich mit
+Band außen). Bei Linien mit einseitigen Zeichen oder Farbbändern
 (z. B. Baugrenze farbig, Böschung, Deich) liegen diese in Digitalisierrichtung rechts; zum Wechseln der Seite
 die Linie umdrehen.
 
