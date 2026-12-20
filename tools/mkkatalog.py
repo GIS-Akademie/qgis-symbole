@@ -158,7 +158,8 @@ Unter jedem Punktsymbol steht der Dateiname der SVG, unter Linien und Flächen d
 <p id="leer" hidden>Kein Symbol passt zu dieser Suche. Versuchen Sie ein kürzeres Wort oder eine andere Sammlung.</p>
 </main>
 <footer>
-<p>Die Symbole hat die GIS-Akademie gezeichnet; sie stehen unter CC BY 4.0. Die Zeichen sind eigene Entwürfe in Anlehnung an
+<p>Die Symbole hat die GIS-Akademie gezeichnet; sie stehen unter CC BY 4.0. In Karten und Plänen dürfen sie ohne Namensnennung
+verwendet werden; sie gilt nur bei Weitergabe der Symbole selbst. Die Zeichen sind eigene Entwürfe in Anlehnung an
 Regelwerke und keine amtlichen Signaturen. Quellen und Grenzen stehen in der README.
 <span class="nurweb"><a href="{plugin}">Plugin bei plugins.qgis.org</a> · <a href="{repo}">Repository bei GitHub</a></span></p>
 </footer>

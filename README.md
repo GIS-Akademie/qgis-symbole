@@ -373,7 +373,11 @@ Für die Beschriftung der Vorschaubilder genügt notfalls Arial.
 ## Lizenz
 
 © 2026 GIS-Akademie, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
-Bei Weitergabe bitte „GIS-Akademie“ als Urheber nennen.
+
+**Namensnennung nur bei Weitergabe der Symbole:** Für Karten, Pläne, Berichte und andere Werke, in denen die Symbole
+verwendet werden, ist keine Namensnennung erforderlich. Wer die Symbole selbst oder die Symbolbibliothek weitergibt,
+unverändert oder bearbeitet, nennt „GIS-Akademie“ als Urheber und verweist auf die Lizenz. Diese Erlaubnis geht über
+CC BY 4.0 hinaus und gilt zusätzlich.
 
 Das QGIS-Plugin „GIS-Akademie Symbole“ (Code unter `tools/plugin/`) steht unter der GNU General Public License,
 Version 2 oder später. Die im Plugin enthaltenen Symbole dürfen wahlweise unter dieser GPL oder unter CC BY 4.0

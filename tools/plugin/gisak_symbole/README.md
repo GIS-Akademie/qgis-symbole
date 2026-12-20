@@ -33,4 +33,6 @@ Deinstallieren alle Sammlungen abwählen. Ausführliche Anleitung, Symbolkatalog
 - Code: GNU General Public License, version 2 or (at your option) any later version, see `LICENSE`.
 - Symbols (folders `symbole` and `stile`): © GIS-Akademie, at your option either under the GNU General Public
   License, version 2 or later (`LICENSE`), or under Creative Commons Attribution 4.0 International
-  (`LICENSE_SYMBOLE`). When using CC BY 4.0, credit “GIS-Akademie”.
+  (`LICENSE_SYMBOLE`). When using CC BY 4.0, credit “GIS-Akademie” if you
+  redistribute the symbols or the library itself; maps, plans and reports that merely use the symbols need no
+  attribution (additional permission by GIS-Akademie).
