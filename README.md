@@ -363,6 +363,13 @@ Für die Beschriftung der Vorschaubilder genügt notfalls Arial.
   zeigen eine Nachbildung; Punktmuster und Schraffuren können in QGIS leicht versetzt beginnen.
 - Marken- und Unternehmenslogos wurden bewusst nicht nachgebildet.
 
+## Dank
+
+- **Florian Hering** hat die Linien- und Flächensymbole der Version 1.8 in beiden Digitalisierrichtungen geprüft. Auf
+  seinen Hinweis liegen die einseitigen Zeichen bei Straßenbahn, Deichverteidigungslinie, Hecke und Reitweg seit 1.9
+  rechts in Digitalisierrichtung; von ihm stammen auch die Anregungen zu Baulinie, Baugrenze und
+  Straßenbegrenzungslinie als Flächenumriss und zum räumlichen Geltungsbereich mit Band außen.
+
 ## Lizenz
 
 © 2026 GIS-Akademie, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
